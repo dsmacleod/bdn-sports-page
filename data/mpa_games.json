@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T19:12:01.099959+00:00",
+  "last_updated": "2026-11-29T10:04:10.556236+00:00",
   "games": [
     {
       "game_id": "39443",
@@ -21650,6 +21650,33 @@
       "away": "Portland"
     },
     {
+      "game_id": "77109",
+      "date": "2026-12-10",
+      "time": "5:00 PM",
+      "sport": "Girls Basketball",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "Lawrence High School",
+      "teams": [
+        {
+          "school": "Lawrence",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Messalonskee",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Lawrence",
+      "away": "Messalonskee"
+    },
+    {
       "game_id": "75759",
       "date": "2026-12-07",
       "time": "5:30 PM",
@@ -21856,18 +21883,20 @@
         {
           "school": "Portland",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 6
         },
         {
           "school": "Gorham",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 0
         }
       ],
       "home": "Portland",
-      "away": "Gorham"
+      "away": "Gorham",
+      "home_score": 6,
+      "away_score": 0
     },
     {
       "game_id": "75867",

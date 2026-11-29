@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T19:12:01.099959+00:00",
+  "last_updated": "2026-11-29T10:04:10.556236+00:00",
   "season": "fall",
   "games": [
     {
@@ -10599,6 +10599,19 @@
       "gender": ""
     },
     {
+      "game_id": "77109",
+      "date": "2026-12-10",
+      "time": "5:00 PM",
+      "type": "League",
+      "status": "Normal",
+      "level": "Varsity",
+      "home": "Lawrence",
+      "away": "Messalonskee",
+      "site": "Lawrence High School",
+      "sport": "Girls Basketball",
+      "gender": ""
+    },
+    {
       "game_id": "75759",
       "date": "2026-12-07",
       "time": "5:30 PM",
@@ -10704,7 +10717,9 @@
       "away": "Gorham",
       "site": "Troubh Ice Arena",
       "sport": "Ice Hockey",
-      "gender": "Girls"
+      "gender": "Girls",
+      "home_score": 6,
+      "away_score": 0
     },
     {
       "game_id": "75867",
