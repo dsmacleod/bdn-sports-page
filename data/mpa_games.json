@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T10:04:10.556236+00:00",
+  "last_updated": "2026-11-29T19:36:23.942681+00:00",
   "games": [
     {
       "game_id": "39443",
@@ -12029,7 +12029,7 @@
     {
       "game_id": "66091",
       "date": "2026-12-10",
-      "time": "6:00 PM",
+      "time": "6:30 PM",
       "sport": "Girls Basketball",
       "gender": "",
       "level": "Varsity",
@@ -15253,7 +15253,7 @@
     {
       "game_id": "68535",
       "date": "2026-12-12",
-      "time": "2:30 PM",
+      "time": "2:00 PM",
       "sport": "Boys Basketball",
       "gender": "",
       "level": "Varsity",
@@ -18817,13 +18817,13 @@
     {
       "game_id": "73050",
       "date": "2026-12-01",
-      "time": "4:00 PM",
+      "time": "1:00 PM",
       "sport": "Girls Basketball",
       "gender": "",
       "level": "Varsity",
       "type": "League",
       "status": "Normal",
-      "site": "Temple Academy",
+      "site": "KVCC",
       "teams": [
         {
           "school": "Temple Academy",
@@ -19357,29 +19357,29 @@
     {
       "game_id": "74196",
       "date": "2026-12-10",
-      "time": "6:00 PM",
+      "time": "5:00 PM",
       "sport": "Boys Basketball",
       "gender": "",
       "level": "Varsity",
       "type": "League",
       "status": "Normal",
-      "site": "Telstar",
+      "site": "Sacopee Valley",
       "teams": [
         {
           "school": "Telstar Regional",
-          "home_away": "Home",
+          "home_away": "Away",
           "result": "",
           "score": null
         },
         {
           "school": "Sacopee Valley",
-          "home_away": "Away",
+          "home_away": "Home",
           "result": "",
           "score": null
         }
       ],
-      "home": "Telstar Regional",
-      "away": "Sacopee Valley"
+      "home": "Sacopee Valley",
+      "away": "Telstar Regional"
     },
     {
       "game_id": "74200",
@@ -20248,13 +20248,13 @@
     {
       "game_id": "72832",
       "date": "2026-12-01",
-      "time": "5:30 PM",
+      "time": "2:30 PM",
       "sport": "Boys Basketball",
       "gender": "",
       "level": "Varsity",
       "type": "League",
       "status": "Normal",
-      "site": "Temple",
+      "site": "KVCC",
       "teams": [
         {
           "school": "Temple Academy",
@@ -23247,18 +23247,20 @@
         {
           "school": "York",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 0
         },
         {
           "school": "Winslow",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 3
         }
       ],
       "home": "York",
-      "away": "Winslow"
+      "away": "Winslow",
+      "home_score": 0,
+      "away_score": 3
     },
     {
       "game_id": "63086",

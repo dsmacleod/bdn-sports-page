@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T10:04:10.556236+00:00",
+  "last_updated": "2026-11-29T19:36:23.942681+00:00",
   "season": "fall",
   "games": [
     {
@@ -5960,7 +5960,7 @@
     {
       "game_id": "66091",
       "date": "2026-12-10",
-      "time": "6:00 PM",
+      "time": "6:30 PM",
       "type": "League",
       "status": "Normal",
       "level": "Varsity",
@@ -7520,7 +7520,7 @@
     {
       "game_id": "68535",
       "date": "2026-12-12",
-      "time": "2:30 PM",
+      "time": "2:00 PM",
       "type": "League",
       "status": "Normal",
       "level": "Varsity",
@@ -9236,13 +9236,13 @@
     {
       "game_id": "73050",
       "date": "2026-12-01",
-      "time": "4:00 PM",
+      "time": "1:00 PM",
       "type": "League",
       "status": "Normal",
       "level": "Varsity",
       "home": "Temple Academy",
       "away": "Forest Hills Consolidated",
-      "site": "Temple Academy",
+      "site": "KVCC",
       "sport": "Girls Basketball",
       "gender": ""
     },
@@ -9496,13 +9496,13 @@
     {
       "game_id": "74196",
       "date": "2026-12-10",
-      "time": "6:00 PM",
+      "time": "5:00 PM",
       "type": "League",
       "status": "Normal",
       "level": "Varsity",
-      "home": "Telstar Regional",
-      "away": "Sacopee Valley",
-      "site": "Telstar",
+      "home": "Sacopee Valley",
+      "away": "Telstar Regional",
+      "site": "Sacopee Valley",
       "sport": "Boys Basketball",
       "gender": ""
     },
@@ -9925,13 +9925,13 @@
     {
       "game_id": "72832",
       "date": "2026-12-01",
-      "time": "5:30 PM",
+      "time": "2:30 PM",
       "type": "League",
       "status": "Normal",
       "level": "Varsity",
       "home": "Temple Academy",
       "away": "Forest Hills Consolidated",
-      "site": "Temple",
+      "site": "KVCC",
       "sport": "Boys Basketball",
       "gender": ""
     },
@@ -11389,7 +11389,9 @@
       "away": "Winslow",
       "site": "Rochester Ice Arena",
       "sport": "Ice Hockey",
-      "gender": "Girls"
+      "gender": "Girls",
+      "home_score": 0,
+      "away_score": 3
     },
     {
       "game_id": "63086",
