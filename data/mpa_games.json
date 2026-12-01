@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T11:21:13.574404+00:00",
+  "last_updated": "2026-12-01T00:28:00.731753+00:00",
   "games": [
     {
       "game_id": "39443",
@@ -8098,6 +8098,60 @@
       "away": "Westbrook"
     },
     {
+      "game_id": "77440",
+      "date": "2026-12-11",
+      "time": "4:00 PM",
+      "sport": "Swimming",
+      "gender": "Boys",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "St. Joseph's College Pool",
+      "teams": [
+        {
+          "school": "Windham",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Yarmouth",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Windham",
+      "away": "Yarmouth"
+    },
+    {
+      "game_id": "77442",
+      "date": "2026-12-11",
+      "time": "4:00 PM",
+      "sport": "Swimming",
+      "gender": "Girls",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "St. Joseph's College Pool",
+      "teams": [
+        {
+          "school": "Windham",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Yarmouth",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Windham",
+      "away": "Yarmouth"
+    },
+    {
       "game_id": "67058",
       "date": "2026-12-11",
       "time": "4:00 PM",
@@ -8686,6 +8740,294 @@
           "score": null
         }
       ]
+    },
+    {
+      "game_id": "77490",
+      "date": "2026-12-11",
+      "time": "4:00 PM",
+      "sport": "Wrestling",
+      "gender": "Girls",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "Mountain Valley High School",
+      "teams": [
+        {
+          "school": "Mountain Valley",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Mt. Ararat",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Mountain Valley",
+      "away": "Mt. Ararat"
+    },
+    {
+      "game_id": "77320",
+      "date": "2026-12-09",
+      "time": "4:30 PM",
+      "sport": "Wrestling",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "@ Erskine Academy",
+      "teams": [
+        {
+          "school": "Erskine Academy",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Oxford Hills",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Messalonskee",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ]
+    },
+    {
+      "game_id": "77332",
+      "date": "2026-12-05",
+      "time": "10:00 AM",
+      "sport": "Wrestling",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "Woodland Jr/Sr High School",
+      "teams": [
+        {
+          "school": "Woodland Sr.",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Calais",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Piscataquis Community",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ]
+    },
+    {
+      "game_id": "77185",
+      "date": "2026-12-12",
+      "time": "8:00 AM",
+      "sport": "Wrestling",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "@ Mountain Valley",
+      "teams": [
+        {
+          "school": "Mountain Valley",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Oxford Hills",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Bonny Eagle",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Bucksport",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Caribou",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Dexter Regional",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Dirigo",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Edward Little",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Ellsworth",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Erskine Academy",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Fort Kent Community",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Foxcroft Academy",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Fryeburg Academy",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Kennebunk",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Lincoln Academy",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Lisbon",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Mattanawcook Academy",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Monmouth Academy",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Mt. Blue",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Penobscot Valley",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Spruce Mountain",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Wells",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ]
+    },
+    {
+      "game_id": "77188",
+      "date": "2026-12-11",
+      "time": "4:00 PM",
+      "sport": "Wrestling",
+      "gender": "Girls",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "@ Mt Valley HS",
+      "teams": [
+        {
+          "school": "Mountain Valley",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Oxford Hills",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Mountain Valley",
+      "away": "Oxford Hills"
+    },
+    {
+      "game_id": "77190",
+      "date": "2026-12-11",
+      "time": "3:00 PM",
+      "sport": "Wrestling",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "@ Mountain Valley HS",
+      "teams": [
+        {
+          "school": "Mountain Valley",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Oxford Hills",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Mountain Valley",
+      "away": "Oxford Hills"
     },
     {
       "game_id": "76210",
@@ -11342,7 +11684,7 @@
     },
     {
       "game_id": "63295",
-      "date": "2026-12-04",
+      "date": "2026-12-03",
       "time": "6:30 PM",
       "sport": "Boys Basketball",
       "gender": "",
@@ -11531,7 +11873,7 @@
     },
     {
       "game_id": "63406",
-      "date": "2026-12-04",
+      "date": "2026-12-03",
       "time": "5:00 PM",
       "sport": "Girls Basketball",
       "gender": "",
@@ -11910,7 +12252,7 @@
     {
       "game_id": "62976",
       "date": "2026-12-07",
-      "time": "5:30 PM",
+      "time": "6:00 PM",
       "sport": "Girls Basketball",
       "gender": "",
       "level": "Varsity",
@@ -11936,8 +12278,8 @@
     },
     {
       "game_id": "62982",
-      "date": "2026-12-12",
-      "time": "11:00 AM",
+      "date": "2026-12-11",
+      "time": "6:00 PM",
       "sport": "Girls Basketball",
       "gender": "",
       "level": "Varsity",
@@ -18372,33 +18714,6 @@
       "away": "Cheverus"
     },
     {
-      "game_id": "72755",
-      "date": "2026-12-09",
-      "time": "12:00 PM",
-      "sport": "Girls Basketball",
-      "gender": "",
-      "level": "Varsity",
-      "type": "League",
-      "status": "Normal",
-      "site": "Sanford High School",
-      "teams": [
-        {
-          "school": "Sanford",
-          "home_away": "Home",
-          "result": "",
-          "score": null
-        },
-        {
-          "school": "Bonny Eagle",
-          "home_away": "Away",
-          "result": "",
-          "score": null
-        }
-      ],
-      "home": "Sanford",
-      "away": "Bonny Eagle"
-    },
-    {
       "game_id": "72828",
       "date": "2026-12-01",
       "time": "6:30 PM",
@@ -21288,6 +21603,330 @@
       "away": "Messalonskee"
     },
     {
+      "game_id": "77228",
+      "date": "2026-12-14",
+      "time": "7:00 PM",
+      "sport": "Boys Basketball",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "Freeport High School",
+      "teams": [
+        {
+          "school": "Freeport",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Cape Elizabeth",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Freeport",
+      "away": "Cape Elizabeth"
+    },
+    {
+      "game_id": "77235",
+      "date": "2026-12-04",
+      "time": "5:30 PM",
+      "sport": "Boys Basketball",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "Dirigo HS",
+      "teams": [
+        {
+          "school": "Dirigo",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Mountain Valley",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Dirigo",
+      "away": "Mountain Valley"
+    },
+    {
+      "game_id": "77237",
+      "date": "2026-12-07",
+      "time": "6:30 PM",
+      "sport": "Boys Basketball",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "Puiia Gymnasium",
+      "teams": [
+        {
+          "school": "Mountain Valley",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Hall-Dale HS",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Mountain Valley",
+      "away": "Hall-Dale HS"
+    },
+    {
+      "game_id": "77256",
+      "date": "2026-12-04",
+      "time": "7:00 PM",
+      "sport": "Girls Basketball",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "DHS",
+      "teams": [
+        {
+          "school": "Dirigo",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Mountain Valley",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Dirigo",
+      "away": "Mountain Valley"
+    },
+    {
+      "game_id": "77261",
+      "date": "2026-12-10",
+      "time": "6:00 PM",
+      "sport": "Girls Basketball",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "Puiia Gymnasium",
+      "teams": [
+        {
+          "school": "Mountain Valley",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Boothbay Region",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Mountain Valley",
+      "away": "Boothbay Region"
+    },
+    {
+      "game_id": "77277",
+      "date": "2026-12-10",
+      "time": "6:30 PM",
+      "sport": "Girls Basketball",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "George Stevens",
+      "teams": [
+        {
+          "school": "George Stevens Academy",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Central",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "George Stevens Academy",
+      "away": "Central"
+    },
+    {
+      "game_id": "77293",
+      "date": "2026-12-04",
+      "time": "6:30 PM",
+      "sport": "Boys Basketball",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "Woodland Jr/Sr High School",
+      "teams": [
+        {
+          "school": "Woodland Sr.",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Jonesport-Beals",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Woodland Sr.",
+      "away": "Jonesport-Beals"
+    },
+    {
+      "game_id": "77297",
+      "date": "2026-12-09",
+      "time": "6:30 PM",
+      "sport": "Boys Basketball",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "Woodland Jr/Sr High School",
+      "teams": [
+        {
+          "school": "Woodland Sr.",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Machias Memorial",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Woodland Sr.",
+      "away": "Machias Memorial"
+    },
+    {
+      "game_id": "77312",
+      "date": "2026-12-04",
+      "time": "5:00 PM",
+      "sport": "Girls Basketball",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "Woodland Jr/Sr High School",
+      "teams": [
+        {
+          "school": "Woodland Sr.",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Jonesport-Beals",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Woodland Sr.",
+      "away": "Jonesport-Beals"
+    },
+    {
+      "game_id": "77314",
+      "date": "2026-12-08",
+      "time": "6:00 PM",
+      "sport": "Girls Basketball",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "Woodland Jr/Sr High School",
+      "teams": [
+        {
+          "school": "Woodland Sr.",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Machias Memorial",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Woodland Sr.",
+      "away": "Machias Memorial"
+    },
+    {
+      "game_id": "77492",
+      "date": "2026-12-08",
+      "time": "6:30 PM",
+      "sport": "Girls Basketball",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "George Stevens Academy",
+      "teams": [
+        {
+          "school": "George Stevens Academy",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Washington Academy",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "George Stevens Academy",
+      "away": "Washington Academy"
+    },
+    {
+      "game_id": "76856",
+      "date": "2026-12-14",
+      "time": "6:30 PM",
+      "sport": "Ice Hockey",
+      "gender": "Boys",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "Hampden Academy",
+      "teams": [
+        {
+          "school": "Hampden Academy",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Falmouth",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Hampden Academy",
+      "away": "Falmouth"
+    },
+    {
       "game_id": "76637",
       "date": "2026-11-27",
       "time": "5:40 PM",
@@ -21367,33 +22006,6 @@
       ],
       "home": "Lewiston",
       "away": "Gorham"
-    },
-    {
-      "game_id": "76856",
-      "date": "2026-12-14",
-      "time": "6:30 PM",
-      "sport": "Ice Hockey",
-      "gender": "Boys",
-      "level": "Varsity",
-      "type": "League",
-      "status": "Normal",
-      "site": "Hampden Academy",
-      "teams": [
-        {
-          "school": "Hampden Academy",
-          "home_away": "Home",
-          "result": "",
-          "score": null
-        },
-        {
-          "school": "Falmouth",
-          "home_away": "Away",
-          "result": "",
-          "score": null
-        }
-      ],
-      "home": "Hampden Academy",
-      "away": "Falmouth"
     },
     {
       "game_id": "74957",
@@ -22017,18 +22629,20 @@
         {
           "school": "Cheverus",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 2
         },
         {
           "school": "Portland",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 5
         }
       ],
       "home": "Portland",
-      "away": "Cheverus"
+      "away": "Cheverus",
+      "home_score": 5,
+      "away_score": 2
     },
     {
       "game_id": "69553",
@@ -23024,14 +23638,14 @@
           "score": null
         },
         {
-          "school": "Portland",
+          "school": "Cape Elizabeth",
           "home_away": "Away",
           "result": "",
           "score": null
         }
       ],
       "home": "Edward Little",
-      "away": "Portland"
+      "away": "Cape Elizabeth"
     },
     {
       "game_id": "63552",
@@ -23175,7 +23789,7 @@
     {
       "game_id": "63562",
       "date": "2026-12-12",
-      "time": "4:30 PM",
+      "time": "2:00 PM",
       "sport": "Ice Hockey",
       "gender": "Girls",
       "level": "Varsity",
