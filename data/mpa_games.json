@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T09:34:41.365972+00:00",
+  "last_updated": "2026-12-03T00:10:09.113222+00:00",
   "games": [
     {
       "game_id": "39443",
@@ -4713,10 +4713,14 @@
           "home_away": "Away",
           "result": "",
           "score": null
+        },
+        {
+          "school": "Bonny Eagle",
+          "home_away": "Away",
+          "result": "",
+          "score": null
         }
-      ],
-      "home": "Gorham",
-      "away": "Portland"
+      ]
     },
     {
       "game_id": "71214",
@@ -4740,10 +4744,14 @@
           "home_away": "Away",
           "result": "",
           "score": null
+        },
+        {
+          "school": "Massabesic",
+          "home_away": "Away",
+          "result": "",
+          "score": null
         }
-      ],
-      "home": "Gorham",
-      "away": "Portland"
+      ]
     },
     {
       "game_id": "75802",
@@ -4960,6 +4968,114 @@
       ],
       "home": "Windham",
       "away": "Yarmouth"
+    },
+    {
+      "game_id": "77936",
+      "date": "2026-12-10",
+      "time": "6:30 PM",
+      "sport": "Swimming",
+      "gender": "Boys",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "Alfond Youth & Community Center",
+      "teams": [
+        {
+          "school": "Waterville",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Ellsworth",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Waterville",
+      "away": "Ellsworth"
+    },
+    {
+      "game_id": "77961",
+      "date": "2026-12-10",
+      "time": "6:30 PM",
+      "sport": "Swimming",
+      "gender": "Girls",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "Alfond Youth & Community Center",
+      "teams": [
+        {
+          "school": "Waterville",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Ellsworth",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Waterville",
+      "away": "Ellsworth"
+    },
+    {
+      "game_id": "77976",
+      "date": "2026-12-11",
+      "time": "4:00 PM",
+      "sport": "Swimming",
+      "gender": "Boys",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "UNE",
+      "teams": [
+        {
+          "school": "Kennebunk",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Greely",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Kennebunk",
+      "away": "Greely"
+    },
+    {
+      "game_id": "78011",
+      "date": "2026-12-11",
+      "time": "4:00 PM",
+      "sport": "Swimming",
+      "gender": "Girls",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "UNE",
+      "teams": [
+        {
+          "school": "Kennebunk",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Greely",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Kennebunk",
+      "away": "Greely"
     },
     {
       "game_id": "66755",
@@ -5762,6 +5878,33 @@
       ]
     },
     {
+      "game_id": "77490",
+      "date": "2026-12-11",
+      "time": "4:00 PM",
+      "sport": "Wrestling",
+      "gender": "Girls",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "Mountain Valley High School",
+      "teams": [
+        {
+          "school": "Mountain Valley",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Mt. Ararat",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Mountain Valley",
+      "away": "Mt. Ararat"
+    },
+    {
       "game_id": "77320",
       "date": "2026-12-09",
       "time": "4:30 PM",
@@ -5822,33 +5965,6 @@
           "score": null
         }
       ]
-    },
-    {
-      "game_id": "77490",
-      "date": "2026-12-11",
-      "time": "4:00 PM",
-      "sport": "Wrestling",
-      "gender": "Girls",
-      "level": "Varsity",
-      "type": "League",
-      "status": "Normal",
-      "site": "Mountain Valley High School",
-      "teams": [
-        {
-          "school": "Mountain Valley",
-          "home_away": "Home",
-          "result": "",
-          "score": null
-        },
-        {
-          "school": "Mt. Ararat",
-          "home_away": "Away",
-          "result": "",
-          "score": null
-        }
-      ],
-      "home": "Mountain Valley",
-      "away": "Mt. Ararat"
     },
     {
       "game_id": "77536",
@@ -6970,43 +7086,6 @@
         },
         {
           "school": "Erskine Academy",
-          "home_away": "Away",
-          "result": "",
-          "score": null
-        }
-      ]
-    },
-    {
-      "game_id": "73100",
-      "date": "2026-12-16",
-      "time": "6:00 PM",
-      "sport": "Wrestling",
-      "gender": "",
-      "level": "Varsity",
-      "type": "League",
-      "status": "Normal",
-      "site": "@ Oxford Hills",
-      "teams": [
-        {
-          "school": "Oxford Hills",
-          "home_away": "Home",
-          "result": "",
-          "score": null
-        },
-        {
-          "school": "Gardiner Area",
-          "home_away": "Away",
-          "result": "",
-          "score": null
-        },
-        {
-          "school": "Mountain Valley",
-          "home_away": "Away",
-          "result": "",
-          "score": null
-        },
-        {
-          "school": "Skowhegan Area",
           "home_away": "Away",
           "result": "",
           "score": null
@@ -11182,23 +11261,23 @@
       "level": "Varsity",
       "type": "League",
       "status": "Normal",
-      "site": "Lee Academy",
+      "site": "Southern Aroostook",
       "teams": [
         {
           "school": "Lee Academy",
-          "home_away": "Home",
+          "home_away": "Away",
           "result": "",
           "score": null
         },
         {
           "school": "Southern Aroostook",
-          "home_away": "Away",
+          "home_away": "Home",
           "result": "",
           "score": null
         }
       ],
-      "home": "Lee Academy",
-      "away": "Southern Aroostook"
+      "home": "Southern Aroostook",
+      "away": "Lee Academy"
     },
     {
       "game_id": "62715",
@@ -15604,7 +15683,7 @@
     {
       "game_id": "69663",
       "date": "2026-12-16",
-      "time": "11:30 AM",
+      "time": "2:15 PM",
       "sport": "Boys Basketball",
       "gender": "",
       "level": "Varsity",
@@ -15613,20 +15692,12 @@
       "site": "North Haven",
       "teams": [
         {
-          "school": "North Haven Community",
-          "home_away": "Home",
-          "result": "",
-          "score": null
-        },
-        {
           "school": "Islesboro Central",
           "home_away": "Away",
           "result": "",
           "score": null
         }
-      ],
-      "home": "North Haven Community",
-      "away": "Islesboro Central"
+      ]
     },
     {
       "game_id": "69715",
@@ -17743,7 +17814,7 @@
     {
       "game_id": "72031",
       "date": "2026-12-12",
-      "time": "1:30 PM",
+      "time": "3:00 PM",
       "sport": "Girls Basketball",
       "gender": "",
       "level": "Varsity",
@@ -21612,23 +21683,23 @@
       "level": "Varsity",
       "type": "League",
       "status": "Normal",
-      "site": "DHS Gym",
+      "site": "Portland Expo",
       "teams": [
         {
           "school": "Deering",
-          "home_away": "Home",
+          "home_away": "Away",
           "result": "",
           "score": null
         },
         {
           "school": "Portland",
-          "home_away": "Away",
+          "home_away": "Home",
           "result": "",
           "score": null
         }
       ],
-      "home": "Deering",
-      "away": "Portland"
+      "home": "Portland",
+      "away": "Deering"
     },
     {
       "game_id": "77109",
@@ -21874,7 +21945,34 @@
       "away": "Traip Academy"
     },
     {
-      "game_id": "77492",
+      "game_id": "77734",
+      "date": "2026-12-05",
+      "time": "12:00 PM",
+      "sport": "Girls Basketball",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "OOBHS",
+      "teams": [
+        {
+          "school": "Old Orchard Beach",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Waynflete",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Old Orchard Beach",
+      "away": "Waynflete"
+    },
+    {
+      "game_id": "77736",
       "date": "2026-12-08",
       "time": "6:30 PM",
       "sport": "Girls Basketball",
@@ -21882,23 +21980,401 @@
       "level": "Varsity",
       "type": "League",
       "status": "Normal",
-      "site": "George Stevens Academy",
+      "site": "OOBHS",
       "teams": [
         {
-          "school": "George Stevens Academy",
+          "school": "Old Orchard Beach",
           "home_away": "Home",
           "result": "",
           "score": null
         },
         {
-          "school": "Washington Academy",
+          "school": "Carrabec",
           "home_away": "Away",
           "result": "",
           "score": null
         }
       ],
-      "home": "George Stevens Academy",
-      "away": "Washington Academy"
+      "home": "Old Orchard Beach",
+      "away": "Carrabec"
+    },
+    {
+      "game_id": "77738",
+      "date": "2026-12-11",
+      "time": "7:00 PM",
+      "sport": "Girls Basketball",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "OOBHS",
+      "teams": [
+        {
+          "school": "Old Orchard Beach",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "North Yarmouth Academy",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Old Orchard Beach",
+      "away": "North Yarmouth Academy"
+    },
+    {
+      "game_id": "77759",
+      "date": "2026-12-05",
+      "time": "2:30 PM",
+      "sport": "Boys Basketball",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "Lee Academy",
+      "teams": [
+        {
+          "school": "Lee Academy",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Searsport HS",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Lee Academy",
+      "away": "Searsport HS"
+    },
+    {
+      "game_id": "77761",
+      "date": "2026-12-07",
+      "time": "7:00 PM",
+      "sport": "Boys Basketball",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "Katahdin HS",
+      "teams": [
+        {
+          "school": "Katahdin HS",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Lee Academy",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Katahdin HS",
+      "away": "Lee Academy"
+    },
+    {
+      "game_id": "77769",
+      "date": "2026-12-05",
+      "time": "3:30 PM",
+      "sport": "Boys Basketball",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "Presque Isle High School",
+      "teams": [
+        {
+          "school": "Presque Isle",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Old Town",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Presque Isle",
+      "away": "Old Town"
+    },
+    {
+      "game_id": "77771",
+      "date": "2026-12-09",
+      "time": "7:00 PM",
+      "sport": "Boys Basketball",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "Presque Isle High School",
+      "teams": [
+        {
+          "school": "Presque Isle",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Houlton HS",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Presque Isle",
+      "away": "Houlton HS"
+    },
+    {
+      "game_id": "77780",
+      "date": "2026-12-05",
+      "time": "2:00 PM",
+      "sport": "Girls Basketball",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "Presque Isle High School",
+      "teams": [
+        {
+          "school": "Presque Isle",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Old Town",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Presque Isle",
+      "away": "Old Town"
+    },
+    {
+      "game_id": "77782",
+      "date": "2026-12-08",
+      "time": "7:00 PM",
+      "sport": "Girls Basketball",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "Presque Isle High School",
+      "teams": [
+        {
+          "school": "Presque Isle",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Houlton HS",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Presque Isle",
+      "away": "Houlton HS"
+    },
+    {
+      "game_id": "77788",
+      "date": "2026-12-05",
+      "time": "1:00 PM",
+      "sport": "Girls Basketball",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "Lee Academy",
+      "teams": [
+        {
+          "school": "Lee Academy",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Searsport HS",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Lee Academy",
+      "away": "Searsport HS"
+    },
+    {
+      "game_id": "77790",
+      "date": "2026-12-07",
+      "time": "5:30 PM",
+      "sport": "Girls Basketball",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "Katahdin",
+      "teams": [
+        {
+          "school": "Katahdin HS",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Lee Academy",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Katahdin HS",
+      "away": "Lee Academy"
+    },
+    {
+      "game_id": "77817",
+      "date": "2026-12-04",
+      "time": "4:30 PM",
+      "sport": "Girls Basketball",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "Madawaska",
+      "teams": [
+        {
+          "school": "Madawaska HS",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Katahdin HS",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Madawaska HS",
+      "away": "Katahdin HS"
+    },
+    {
+      "game_id": "77825",
+      "date": "2026-12-04",
+      "time": "6:00 PM",
+      "sport": "Boys Basketball",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "Madawaska",
+      "teams": [
+        {
+          "school": "Madawaska HS",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Katahdin HS",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Madawaska HS",
+      "away": "Katahdin HS"
+    },
+    {
+      "game_id": "77833",
+      "date": "2026-12-12",
+      "time": "1:30 PM",
+      "sport": "Boys Basketball",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "OTHS Mackenzie Gym",
+      "teams": [
+        {
+          "school": "Old Town",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Caribou",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Old Town",
+      "away": "Caribou"
+    },
+    {
+      "game_id": "77859",
+      "date": "2026-12-12",
+      "time": "3:30 PM",
+      "sport": "Girls Basketball",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "Old Town High School",
+      "teams": [
+        {
+          "school": "Old Town",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Caribou",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Old Town",
+      "away": "Caribou"
+    },
+    {
+      "game_id": "77913",
+      "date": "2026-12-09",
+      "time": "5:30 PM",
+      "sport": "Boys Basketball",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "Eastern Maine Sports Academy",
+      "teams": [
+        {
+          "school": "Penobscot Christian",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Islesboro Central",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Penobscot Christian",
+      "away": "Islesboro Central"
     },
     {
       "game_id": "77485",
@@ -21926,6 +22402,195 @@
       ],
       "home": "Kennebunk",
       "away": "Sanford"
+    },
+    {
+      "game_id": "77492",
+      "date": "2026-12-08",
+      "time": "6:30 PM",
+      "sport": "Girls Basketball",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "George Stevens Academy",
+      "teams": [
+        {
+          "school": "George Stevens Academy",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Washington Academy",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "George Stevens Academy",
+      "away": "Washington Academy"
+    },
+    {
+      "game_id": "78092",
+      "date": "2026-12-10",
+      "time": "3:30 PM",
+      "sport": "Boys Basketball",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "TBA",
+      "teams": [
+        {
+          "school": "Waynflete",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "North Yarmouth Academy",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Waynflete",
+      "away": "North Yarmouth Academy"
+    },
+    {
+      "game_id": "78023",
+      "date": "2026-12-16",
+      "time": "7:00 PM",
+      "sport": "Boys Basketball",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "Houlton",
+      "teams": [
+        {
+          "school": "Houlton HS",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Caribou",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Houlton HS",
+      "away": "Caribou"
+    },
+    {
+      "game_id": "78040",
+      "date": "2026-12-12",
+      "time": "1:30 PM",
+      "sport": "Girls Basketball",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "Houlton",
+      "teams": [
+        {
+          "school": "Houlton HS",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Washington Academy",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Houlton HS",
+      "away": "Washington Academy"
+    },
+    {
+      "game_id": "78042",
+      "date": "2026-12-15",
+      "time": "7:00 PM",
+      "sport": "Girls Basketball",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "Houlton HS",
+      "teams": [
+        {
+          "school": "Houlton HS",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Caribou",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Houlton HS",
+      "away": "Caribou"
+    },
+    {
+      "game_id": "78090",
+      "date": "2026-12-05",
+      "time": "7:30 PM",
+      "sport": "Ice Hockey",
+      "gender": "Boys",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "University of Southern Maine",
+      "teams": [
+        {
+          "school": "Windham",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Kennebunk",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Windham",
+      "away": "Kennebunk"
+    },
+    {
+      "game_id": "78140",
+      "date": "2026-12-16",
+      "time": "8:30 PM",
+      "sport": "Ice Hockey",
+      "gender": "Boys",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "USM",
+      "teams": [
+        {
+          "school": "Windham",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Thornton Academy",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Windham",
+      "away": "Thornton Academy"
     },
     {
       "game_id": "76856",
@@ -25204,6 +25869,25 @@
         {
           "school": "Medomak Valley",
           "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ]
+    },
+    {
+      "game_id": "77979",
+      "date": "2026-12-12",
+      "time": "10:00 AM",
+      "sport": "Nordic Ski",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "Quarry Road--Waterville",
+      "teams": [
+        {
+          "school": "Waterville",
+          "home_away": "Home",
           "result": "",
           "score": null
         }
