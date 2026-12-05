@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T10:26:06.165815+00:00",
+  "last_updated": "2026-12-05T19:36:40.241855+00:00",
   "games": [
     {
       "game_id": "57847",
@@ -11540,18 +11540,20 @@
         {
           "school": "Machias Memorial",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 72
         },
         {
           "school": "Deer Isle-Stonington",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 32
         }
       ],
       "home": "Machias Memorial",
-      "away": "Deer Isle-Stonington"
+      "away": "Deer Isle-Stonington",
+      "home_score": 72,
+      "away_score": 32
     },
     {
       "game_id": "68997",
@@ -15221,18 +15223,20 @@
         {
           "school": "Oxford Hills",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 12
         },
         {
           "school": "Hampden Academy",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 76
         }
       ],
       "home": "Oxford Hills",
-      "away": "Hampden Academy"
+      "away": "Hampden Academy",
+      "home_score": 12,
+      "away_score": 76
     },
     {
       "game_id": "71152",
@@ -18833,18 +18837,20 @@
         {
           "school": "Bangor Christian",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 72
         },
         {
           "school": "Stearns Sr.",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 26
         }
       ],
       "home": "Bangor Christian",
-      "away": "Stearns Sr."
+      "away": "Stearns Sr.",
+      "home_score": 72,
+      "away_score": 26
     },
     {
       "game_id": "67588",
@@ -18941,18 +18947,20 @@
         {
           "school": "Bangor Christian",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 61
         },
         {
           "school": "Stearns Sr.",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 72
         }
       ],
       "home": "Bangor Christian",
-      "away": "Stearns Sr."
+      "away": "Stearns Sr.",
+      "home_score": 61,
+      "away_score": 72
     },
     {
       "game_id": "67646",
@@ -19103,18 +19111,20 @@
         {
           "school": "Deering",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 26
         },
         {
           "school": "Portland",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 66
         }
       ],
       "home": "Deering",
-      "away": "Portland"
+      "away": "Portland",
+      "home_score": 26,
+      "away_score": 66
     },
     {
       "game_id": "67744",
@@ -20324,18 +20334,20 @@
         {
           "school": "Poland Regional",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 53
         },
         {
           "school": "Yarmouth",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 70
         }
       ],
       "home": "Poland Regional",
-      "away": "Yarmouth"
+      "away": "Yarmouth",
+      "home_score": 53,
+      "away_score": 70
     },
     {
       "game_id": "68211",
@@ -23327,18 +23339,20 @@
         {
           "school": "Old Orchard Beach",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 38
         },
         {
           "school": "Waynflete",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 31
         }
       ],
       "home": "Old Orchard Beach",
-      "away": "Waynflete"
+      "away": "Waynflete",
+      "home_score": 38,
+      "away_score": 31
     },
     {
       "game_id": "77736",
@@ -31885,18 +31899,20 @@
         {
           "school": "Brunswick",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 2
         },
         {
           "school": "Lake Region",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 4
         }
       ],
       "home": "Brunswick",
-      "away": "Lake Region"
+      "away": "Lake Region",
+      "home_score": 2,
+      "away_score": 4
     },
     {
       "game_id": "62751",
