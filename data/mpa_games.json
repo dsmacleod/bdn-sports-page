@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T10:07:04.349018+00:00",
+  "last_updated": "2026-12-06T19:33:07.168620+00:00",
   "games": [
     {
       "game_id": "57847",
@@ -20294,18 +20294,20 @@
         {
           "school": "Camden Hills Regional",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 46
         },
         {
           "school": "Edward Little",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 47
         }
       ],
       "home": "Camden Hills Regional",
-      "away": "Edward Little"
+      "away": "Edward Little",
+      "home_score": 46,
+      "away_score": 47
     },
     {
       "game_id": "68199",
@@ -22707,18 +22709,20 @@
         {
           "school": "Penquis Valley HS",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 30
         },
         {
           "school": "Narraguagus Sr",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 42
         }
       ],
       "home": "Penquis Valley HS",
-      "away": "Narraguagus Sr"
+      "away": "Narraguagus Sr",
+      "home_score": 30,
+      "away_score": 42
     },
     {
       "game_id": "77078",
@@ -23251,18 +23255,20 @@
         {
           "school": "Old Orchard Beach",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 39
         },
         {
           "school": "Waynflete",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 51
         }
       ],
       "home": "Old Orchard Beach",
-      "away": "Waynflete"
+      "away": "Waynflete",
+      "home_score": 39,
+      "away_score": 51
     },
     {
       "game_id": "77687",
@@ -28993,18 +28999,20 @@
         {
           "school": "Penquis Valley HS",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 53
         },
         {
           "school": "Narraguagus Sr",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 54
         }
       ],
       "home": "Penquis Valley HS",
-      "away": "Narraguagus Sr"
+      "away": "Narraguagus Sr",
+      "home_score": 53,
+      "away_score": 54
     },
     {
       "game_id": "74247",
@@ -30338,18 +30346,20 @@
         {
           "school": "Windham",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 5
         },
         {
           "school": "Kennebunk",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 1
         }
       ],
       "home": "Windham",
-      "away": "Kennebunk"
+      "away": "Kennebunk",
+      "home_score": 5,
+      "away_score": 1
     },
     {
       "game_id": "78140",
@@ -31287,18 +31297,20 @@
         {
           "school": "Winslow",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Tied",
+          "score": 1
         },
         {
           "school": "Yarmouth",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Tied",
+          "score": 1
         }
       ],
       "home": "Winslow",
-      "away": "Yarmouth"
+      "away": "Yarmouth",
+      "home_score": 1,
+      "away_score": 1
     },
     {
       "game_id": "63560",
