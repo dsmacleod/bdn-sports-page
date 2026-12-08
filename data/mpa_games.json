@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T11:14:55.352840+00:00",
+  "last_updated": "2026-12-08T00:52:07.574974+00:00",
   "games": [
     {
       "game_id": "57847",
@@ -12806,7 +12806,7 @@
     {
       "game_id": "69242",
       "date": "2026-12-11",
-      "time": "6:30 PM",
+      "time": "7:00 PM",
       "sport": "Boys Basketball",
       "gender": "",
       "level": "Varsity",
@@ -12833,7 +12833,7 @@
     {
       "game_id": "69244",
       "date": "2026-12-11",
-      "time": "5:00 PM",
+      "time": "5:30 PM",
       "sport": "Girls Basketball",
       "gender": "",
       "level": "Varsity",
@@ -12898,18 +12898,20 @@
         {
           "school": "Biddeford",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 34
         },
         {
           "school": "Sanford",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 62
         }
       ],
       "home": "Biddeford",
-      "away": "Sanford"
+      "away": "Sanford",
+      "home_score": 34,
+      "away_score": 62
     },
     {
       "game_id": "69262",
@@ -13938,18 +13940,20 @@
         {
           "school": "Mt. Blue",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 32
         },
         {
           "school": "Lewiston",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 48
         }
       ],
       "home": "Mt. Blue",
-      "away": "Lewiston"
+      "away": "Lewiston",
+      "home_score": 32,
+      "away_score": 48
     },
     {
       "game_id": "69907",
@@ -17128,18 +17132,20 @@
         {
           "school": "Sacopee Valley",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 49
         },
         {
           "school": "Lisbon",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 42
         }
       ],
       "home": "Sacopee Valley",
-      "away": "Lisbon"
+      "away": "Lisbon",
+      "home_score": 49,
+      "away_score": 42
     },
     {
       "game_id": "66133",
@@ -17744,7 +17750,7 @@
     {
       "game_id": "62883",
       "date": "2026-12-18",
-      "time": "6:30 PM",
+      "time": "7:00 PM",
       "sport": "Boys Basketball",
       "gender": "",
       "level": "Varsity",
@@ -17946,18 +17952,20 @@
         {
           "school": "Brunswick",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 36
         },
         {
           "school": "Greely",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 43
         }
       ],
       "home": "Brunswick",
-      "away": "Greely"
+      "away": "Greely",
+      "home_score": 36,
+      "away_score": 43
     },
     {
       "game_id": "62982",
@@ -18016,7 +18024,7 @@
     {
       "game_id": "62988",
       "date": "2026-12-18",
-      "time": "6:30 PM",
+      "time": "5:00 PM",
       "sport": "Girls Basketball",
       "gender": "",
       "level": "Varsity",
@@ -20317,18 +20325,20 @@
         {
           "school": "Machias Memorial",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 97
         },
         {
           "school": "Shead",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 20
         }
       ],
       "home": "Machias Memorial",
-      "away": "Shead"
+      "away": "Shead",
+      "home_score": 97,
+      "away_score": 20
     },
     {
       "game_id": "68608",
@@ -20807,18 +20817,20 @@
         {
           "school": "Ashland District",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 8
         },
         {
           "school": "Hodgdon HS",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 69
         }
       ],
       "home": "Ashland District",
-      "away": "Hodgdon HS"
+      "away": "Hodgdon HS",
+      "home_score": 8,
+      "away_score": 69
     },
     {
       "game_id": "67935",
@@ -21241,18 +21253,20 @@
         {
           "school": "Central",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 51
         },
         {
           "school": "Maine Central Institute",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 71
         }
       ],
       "home": "Central",
-      "away": "Maine Central Institute"
+      "away": "Maine Central Institute",
+      "home_score": 51,
+      "away_score": 71
     },
     {
       "game_id": "67867",
@@ -24589,18 +24603,20 @@
         {
           "school": "Carrabec",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 35
         },
         {
           "school": "Mt. Abram",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 38
         }
       ],
       "home": "Carrabec",
-      "away": "Mt. Abram"
+      "away": "Mt. Abram",
+      "home_score": 35,
+      "away_score": 38
     },
     {
       "game_id": "73199",
@@ -25791,18 +25807,20 @@
         {
           "school": "Searsport HS",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 36
         },
         {
           "school": "Narraguagus Sr",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 49
         }
       ],
       "home": "Searsport HS",
-      "away": "Narraguagus Sr"
+      "away": "Narraguagus Sr",
+      "home_score": 36,
+      "away_score": 49
     },
     {
       "game_id": "73951",
@@ -25845,18 +25863,20 @@
         {
           "school": "Searsport HS",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 3
         },
         {
           "school": "Narraguagus Sr",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 53
         }
       ],
       "home": "Searsport HS",
-      "away": "Narraguagus Sr"
+      "away": "Narraguagus Sr",
+      "home_score": 3,
+      "away_score": 53
     },
     {
       "game_id": "73969",
@@ -26146,18 +26166,20 @@
         {
           "school": "North Haven Community",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 48
         },
         {
           "school": "Rangeley Lakes Regional",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 66
         }
       ],
       "home": "North Haven Community",
-      "away": "Rangeley Lakes Regional"
+      "away": "Rangeley Lakes Regional",
+      "home_score": 48,
+      "away_score": 66
     },
     {
       "game_id": "74919",
@@ -27427,18 +27449,20 @@
         {
           "school": "Wisdom HS",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 54
         },
         {
           "school": "Madawaska HS",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 16
         }
       ],
       "home": "Wisdom HS",
-      "away": "Madawaska HS"
+      "away": "Madawaska HS",
+      "home_score": 54,
+      "away_score": 16
     },
     {
       "game_id": "75764",
@@ -30416,33 +30440,6 @@
       "away": "Messalonskee"
     },
     {
-      "game_id": "78451",
-      "date": "2026-12-03",
-      "time": "7:00 PM",
-      "sport": "Girls Basketball",
-      "gender": "",
-      "level": "Varsity",
-      "type": "League",
-      "status": "Normal",
-      "site": "Westbrook HS",
-      "teams": [
-        {
-          "school": "Westbrook",
-          "home_away": "Home",
-          "result": "",
-          "score": null
-        },
-        {
-          "school": "Kennebunk",
-          "home_away": "Away",
-          "result": "",
-          "score": null
-        }
-      ],
-      "home": "Westbrook",
-      "away": "Kennebunk"
-    },
-    {
       "game_id": "78460",
       "date": "2026-12-03",
       "time": "",
@@ -31050,6 +31047,60 @@
       "away": "Nokomis"
     },
     {
+      "game_id": "78787",
+      "date": "2026-12-11",
+      "time": "7:00 PM",
+      "sport": "Boys Basketball",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "Westbrook",
+      "teams": [
+        {
+          "school": "Westbrook",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Deering",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Westbrook",
+      "away": "Deering"
+    },
+    {
+      "game_id": "78801",
+      "date": "2026-12-18",
+      "time": "7:00 PM",
+      "sport": "Girls Basketball",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "Westbrook High School",
+      "teams": [
+        {
+          "school": "Westbrook",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Gorham",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Westbrook",
+      "away": "Gorham"
+    },
+    {
       "game_id": "78626",
       "date": "2026-12-08",
       "time": "6:30 PM",
@@ -31090,18 +31141,20 @@
         {
           "school": "Messalonskee",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 4
         },
         {
           "school": "Gorham",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 3
         }
       ],
       "home": "Messalonskee",
-      "away": "Gorham"
+      "away": "Gorham",
+      "home_score": 4,
+      "away_score": 3
     },
     {
       "game_id": "78090",
@@ -31617,18 +31670,20 @@
         {
           "school": "Falmouth",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 3
         },
         {
           "school": "Portland",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 2
         }
       ],
       "home": "Falmouth",
-      "away": "Portland"
+      "away": "Portland",
+      "home_score": 3,
+      "away_score": 2
     },
     {
       "game_id": "75757",
@@ -31949,18 +32004,20 @@
         {
           "school": "Camden Hills Regional",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 1
         },
         {
           "school": "Greely",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 8
         }
       ],
       "home": "Camden Hills Regional",
-      "away": "Greely"
+      "away": "Greely",
+      "home_score": 1,
+      "away_score": 8
     },
     {
       "game_id": "73081",
@@ -32192,18 +32249,20 @@
         {
           "school": "Bangor",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 1
         },
         {
           "school": "Cheverus",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 10
         }
       ],
       "home": "Bangor",
-      "away": "Cheverus"
+      "away": "Cheverus",
+      "home_score": 1,
+      "away_score": 10
     },
     {
       "game_id": "67575",
@@ -32373,18 +32432,20 @@
         {
           "school": "Cheverus",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 1
         },
         {
           "school": "Edward Little",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 5
         }
       ],
       "home": "Cheverus",
-      "away": "Edward Little"
+      "away": "Edward Little",
+      "home_score": 1,
+      "away_score": 5
     },
     {
       "game_id": "67369",
@@ -34035,18 +34096,20 @@
         {
           "school": "Biddeford",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 3
         },
         {
           "school": "Gorham",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 4
         }
       ],
       "home": "Biddeford",
-      "away": "Gorham"
+      "away": "Gorham",
+      "home_score": 3,
+      "away_score": 4
     },
     {
       "game_id": "69566",
@@ -36068,6 +36131,60 @@
           "score": null
         }
       ]
+    },
+    {
+      "game_id": "78772",
+      "date": "2026-12-12",
+      "time": "10:00 AM",
+      "sport": "Nordic Ski",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "@ Quarry Rd.",
+      "teams": [
+        {
+          "school": "KVAC",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Oxford Hills",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "KVAC",
+      "away": "Oxford Hills"
+    },
+    {
+      "game_id": "78774",
+      "date": "2026-12-19",
+      "time": "",
+      "sport": "Nordic Ski",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "@ Sugarloaf Outdoor Center",
+      "teams": [
+        {
+          "school": "KVAC",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Oxford Hills",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "KVAC",
+      "away": "Oxford Hills"
     },
     {
       "game_id": "78572",

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T11:14:55.352840+00:00",
+  "last_updated": "2026-12-08T00:52:07.574974+00:00",
   "season": "winter",
   "games": [
     {
@@ -6079,7 +6079,7 @@
     {
       "game_id": "69242",
       "date": "2026-12-11",
-      "time": "6:30 PM",
+      "time": "7:00 PM",
       "type": "League",
       "status": "Normal",
       "level": "Varsity",
@@ -6092,7 +6092,7 @@
     {
       "game_id": "69244",
       "date": "2026-12-11",
-      "time": "5:00 PM",
+      "time": "5:30 PM",
       "type": "League",
       "status": "Normal",
       "level": "Varsity",
@@ -6126,7 +6126,9 @@
       "away": "Sanford",
       "site": "Biddeford High School - Tiger Gym",
       "sport": "Boys Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 34,
+      "away_score": 62
     },
     {
       "game_id": "69262",
@@ -6634,7 +6636,9 @@
       "away": "Lewiston",
       "site": "Mt. Blue High School",
       "sport": "Girls Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 32,
+      "away_score": 48
     },
     {
       "game_id": "69907",
@@ -8200,7 +8204,9 @@
       "away": "Lisbon",
       "site": "Sacopee Valley High School",
       "sport": "Boys Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 49,
+      "away_score": 42
     },
     {
       "game_id": "66133",
@@ -8497,7 +8503,7 @@
     {
       "game_id": "62883",
       "date": "2026-12-18",
-      "time": "6:30 PM",
+      "time": "7:00 PM",
       "type": "League",
       "status": "Normal",
       "level": "Varsity",
@@ -8598,7 +8604,9 @@
       "away": "Greely",
       "site": "Brunswick High School",
       "sport": "Girls Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 36,
+      "away_score": 43
     },
     {
       "game_id": "62982",
@@ -8629,7 +8637,7 @@
     {
       "game_id": "62988",
       "date": "2026-12-18",
-      "time": "6:30 PM",
+      "time": "5:00 PM",
       "type": "League",
       "status": "Normal",
       "level": "Varsity",
@@ -9751,7 +9759,9 @@
       "away": "Shead",
       "site": "Machias Memorial HS",
       "sport": "Boys Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 97,
+      "away_score": 20
     },
     {
       "game_id": "68608",
@@ -9989,7 +9999,9 @@
       "away": "Hodgdon HS",
       "site": "Ashland District School",
       "sport": "Boys Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 8,
+      "away_score": 69
     },
     {
       "game_id": "67935",
@@ -10199,7 +10211,9 @@
       "away": "Maine Central Institute",
       "site": "Central High School",
       "sport": "Boys Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 51,
+      "away_score": 71
     },
     {
       "game_id": "67867",
@@ -11839,7 +11853,9 @@
       "away": "Mt. Abram",
       "site": "Carrabec High School",
       "sport": "Girls Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 35,
+      "away_score": 38
     },
     {
       "game_id": "73199",
@@ -12425,7 +12441,9 @@
       "away": "Narraguagus Sr",
       "site": "Searsport District High School",
       "sport": "Boys Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 36,
+      "away_score": 49
     },
     {
       "game_id": "73951",
@@ -12451,7 +12469,9 @@
       "away": "Narraguagus Sr",
       "site": "Searsport District High School",
       "sport": "Girls Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 3,
+      "away_score": 53
     },
     {
       "game_id": "73969",
@@ -12598,7 +12618,9 @@
       "away": "Rangeley Lakes Regional",
       "site": "Central Maine Community College",
       "sport": "Boys Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 48,
+      "away_score": 66
     },
     {
       "game_id": "74919",
@@ -13221,7 +13243,9 @@
       "away": "Madawaska HS",
       "site": "Wisdom High School",
       "sport": "Girls Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 54,
+      "away_score": 16
     },
     {
       "game_id": "75764",
@@ -14673,19 +14697,6 @@
       "gender": ""
     },
     {
-      "game_id": "78451",
-      "date": "2026-12-03",
-      "time": "7:00 PM",
-      "type": "League",
-      "status": "Normal",
-      "level": "Varsity",
-      "home": "Westbrook",
-      "away": "Kennebunk",
-      "site": "Westbrook HS",
-      "sport": "Girls Basketball",
-      "gender": ""
-    },
-    {
       "game_id": "78460",
       "date": "2026-12-03",
       "time": "",
@@ -14987,6 +14998,32 @@
       "gender": ""
     },
     {
+      "game_id": "78787",
+      "date": "2026-12-11",
+      "time": "7:00 PM",
+      "type": "League",
+      "status": "Normal",
+      "level": "Varsity",
+      "home": "Westbrook",
+      "away": "Deering",
+      "site": "Westbrook",
+      "sport": "Boys Basketball",
+      "gender": ""
+    },
+    {
+      "game_id": "78801",
+      "date": "2026-12-18",
+      "time": "7:00 PM",
+      "type": "League",
+      "status": "Normal",
+      "level": "Varsity",
+      "home": "Westbrook",
+      "away": "Gorham",
+      "site": "Westbrook High School",
+      "sport": "Girls Basketball",
+      "gender": ""
+    },
+    {
       "game_id": "78626",
       "date": "2026-12-08",
       "time": "6:30 PM",
@@ -15010,7 +15047,9 @@
       "away": "Gorham",
       "site": "Kents Hill",
       "sport": "Ice Hockey",
-      "gender": "Boys"
+      "gender": "Boys",
+      "home_score": 4,
+      "away_score": 3
     },
     {
       "game_id": "78090",
@@ -15271,7 +15310,9 @@
       "away": "Portland",
       "site": "Family Ice",
       "sport": "Ice Hockey",
-      "gender": "Girls"
+      "gender": "Girls",
+      "home_score": 3,
+      "away_score": 2
     },
     {
       "game_id": "75757",
@@ -15435,7 +15476,9 @@
       "away": "Greely",
       "site": "MRC",
       "sport": "Ice Hockey",
-      "gender": "Boys"
+      "gender": "Boys",
+      "home_score": 1,
+      "away_score": 8
     },
     {
       "game_id": "73081",
@@ -15552,7 +15595,9 @@
       "away": "Cheverus",
       "site": "Sawyer Arena",
       "sport": "Ice Hockey",
-      "gender": "Boys"
+      "gender": "Boys",
+      "home_score": 1,
+      "away_score": 10
     },
     {
       "game_id": "67575",
@@ -15643,7 +15688,9 @@
       "away": "Edward Little",
       "site": "Troubh Ice Arena",
       "sport": "Ice Hockey",
-      "gender": "Girls"
+      "gender": "Girls",
+      "home_score": 1,
+      "away_score": 5
     },
     {
       "game_id": "67369",
@@ -16465,7 +16512,9 @@
       "away": "Gorham",
       "site": "Biddeford Ice Arena",
       "sport": "Ice Hockey",
-      "gender": "Girls"
+      "gender": "Girls",
+      "home_score": 3,
+      "away_score": 4
     },
     {
       "game_id": "69566",
@@ -16973,6 +17022,32 @@
       "site": "USM Gorham Field House",
       "sport": "Indoor Track",
       "gender": "Girls"
+    },
+    {
+      "game_id": "78772",
+      "date": "2026-12-12",
+      "time": "10:00 AM",
+      "type": "League",
+      "status": "Normal",
+      "level": "Varsity",
+      "home": "KVAC",
+      "away": "Oxford Hills",
+      "site": "@ Quarry Rd.",
+      "sport": "Nordic Ski",
+      "gender": "Coed"
+    },
+    {
+      "game_id": "78774",
+      "date": "2026-12-19",
+      "time": "",
+      "type": "League",
+      "status": "Normal",
+      "level": "Varsity",
+      "home": "KVAC",
+      "away": "Oxford Hills",
+      "site": "@ Sugarloaf Outdoor Center",
+      "sport": "Nordic Ski",
+      "gender": "Coed"
     },
     {
       "game_id": "78572",
