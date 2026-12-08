@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T12:59:26.931742+00:00",
+  "last_updated": "2026-12-08T22:40:53.876174+00:00",
   "games": [
     {
       "game_id": "57847",
@@ -15265,18 +15265,20 @@
         {
           "school": "Sacopee Valley",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 62
         },
         {
           "school": "Traip Academy",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 46
         }
       ],
       "home": "Sacopee Valley",
-      "away": "Traip Academy"
+      "away": "Traip Academy",
+      "home_score": 62,
+      "away_score": 46
     },
     {
       "game_id": "66131",
@@ -18574,18 +18576,20 @@
         {
           "school": "Marshwood",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 40
         },
         {
           "school": "Massabesic",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 29
         }
       ],
       "home": "Marshwood",
-      "away": "Massabesic"
+      "away": "Massabesic",
+      "home_score": 40,
+      "away_score": 29
     },
     {
       "game_id": "67725",
