@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T14:33:11.051961+00:00",
+  "last_updated": "2026-12-10T01:49:35.271834+00:00",
   "games": [
     {
       "game_id": "57847",
@@ -8978,18 +8978,20 @@
         {
           "school": "Leavitt Area",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 30
         },
         {
           "school": "Gray-New Gloucester",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 64
         }
       ],
       "home": "Leavitt Area",
-      "away": "Gray-New Gloucester"
+      "away": "Gray-New Gloucester",
+      "home_score": 30,
+      "away_score": 64
     },
     {
       "game_id": "70611",
@@ -9300,18 +9302,20 @@
         {
           "school": "Gray-New Gloucester",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 64
         },
         {
           "school": "Leavitt Area",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 53
         }
       ],
       "home": "Gray-New Gloucester",
-      "away": "Leavitt Area"
+      "away": "Leavitt Area",
+      "home_score": 64,
+      "away_score": 53
     },
     {
       "game_id": "70917",
@@ -9354,18 +9358,20 @@
         {
           "school": "Lewiston",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 43
         },
         {
           "school": "Brunswick",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 40
         }
       ],
       "home": "Lewiston",
-      "away": "Brunswick"
+      "away": "Brunswick",
+      "home_score": 43,
+      "away_score": 40
     },
     {
       "game_id": "71653",
@@ -10628,18 +10634,20 @@
         {
           "school": "Bucksport",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 29
         },
         {
           "school": "Maine Central Institute",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 23
         }
       ],
       "home": "Bucksport",
-      "away": "Maine Central Institute"
+      "away": "Maine Central Institute",
+      "home_score": 29,
+      "away_score": 23
     },
     {
       "game_id": "70584",
@@ -11429,18 +11437,20 @@
         {
           "school": "East Grand",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 11
         },
         {
           "school": "Central Aroostook Sr",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 98
         }
       ],
       "home": "Central Aroostook Sr",
-      "away": "East Grand"
+      "away": "East Grand",
+      "home_score": 98,
+      "away_score": 11
     },
     {
       "game_id": "69895",
@@ -12662,18 +12672,20 @@
         {
           "school": "Spruce Mountain",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 61
         },
         {
           "school": "Hall-Dale HS",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 54
         }
       ],
       "home": "Spruce Mountain",
-      "away": "Hall-Dale HS"
+      "away": "Hall-Dale HS",
+      "home_score": 61,
+      "away_score": 54
     },
     {
       "game_id": "69444",
@@ -14011,18 +14023,20 @@
         {
           "school": "Lee Academy",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 75
         },
         {
           "school": "Stearns Sr.",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 66
         }
       ],
       "home": "Lee Academy",
-      "away": "Stearns Sr."
+      "away": "Stearns Sr.",
+      "home_score": 75,
+      "away_score": 66
     },
     {
       "game_id": "67653",
@@ -16528,18 +16542,20 @@
         {
           "school": "Brunswick",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 51
         },
         {
           "school": "Lewiston",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 49
         }
       ],
       "home": "Brunswick",
-      "away": "Lewiston"
+      "away": "Lewiston",
+      "home_score": 51,
+      "away_score": 49
     },
     {
       "game_id": "62877",
@@ -18095,18 +18111,20 @@
         {
           "school": "Greely",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 48
         },
         {
           "school": "Fryeburg Academy",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 33
         }
       ],
       "home": "Greely",
-      "away": "Fryeburg Academy"
+      "away": "Fryeburg Academy",
+      "home_score": 48,
+      "away_score": 33
     },
     {
       "game_id": "67147",
@@ -18232,18 +18250,20 @@
         {
           "school": "Fryeburg Academy",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 48
         },
         {
           "school": "Greely",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 62
         }
       ],
       "home": "Fryeburg Academy",
-      "away": "Greely"
+      "away": "Greely",
+      "home_score": 48,
+      "away_score": 62
     },
     {
       "game_id": "67224",
@@ -19830,18 +19850,20 @@
         {
           "school": "Deering",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 51
         },
         {
           "school": "Bonny Eagle",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 58
         }
       ],
       "home": "Deering",
-      "away": "Bonny Eagle"
+      "away": "Bonny Eagle",
+      "home_score": 51,
+      "away_score": 58
     },
     {
       "game_id": "68293",
@@ -21984,18 +22006,20 @@
         {
           "school": "Narraguagus Sr",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 70
         },
         {
           "school": "George Stevens Academy",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 75
         }
       ],
       "home": "Narraguagus Sr",
-      "away": "George Stevens Academy"
+      "away": "George Stevens Academy",
+      "home_score": 70,
+      "away_score": 75
     },
     {
       "game_id": "74249",
@@ -22368,18 +22392,20 @@
         {
           "school": "Pine Tree Academy",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 34
         },
         {
           "school": "Vinalhaven",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 29
         }
       ],
       "home": "Pine Tree Academy",
-      "away": "Vinalhaven"
+      "away": "Vinalhaven",
+      "home_score": 34,
+      "away_score": 29
     },
     {
       "game_id": "74350",
@@ -22395,18 +22421,20 @@
         {
           "school": "Pine Tree Academy",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 101
         },
         {
           "school": "Vinalhaven",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 24
         }
       ],
       "home": "Pine Tree Academy",
-      "away": "Vinalhaven"
+      "away": "Vinalhaven",
+      "home_score": 101,
+      "away_score": 24
     },
     {
       "game_id": "74363",
@@ -23086,18 +23114,20 @@
         {
           "school": "Rangeley Lakes Regional",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 64
         },
         {
           "school": "Greenville",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 36
         }
       ],
       "home": "Rangeley Lakes Regional",
-      "away": "Greenville"
+      "away": "Greenville",
+      "home_score": 64,
+      "away_score": 36
     },
     {
       "game_id": "74827",
@@ -23227,18 +23257,20 @@
         {
           "school": "Rangeley Lakes Regional",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 30
         },
         {
           "school": "Greenville",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 36
         }
       ],
       "home": "Rangeley Lakes Regional",
-      "away": "Greenville"
+      "away": "Greenville",
+      "home_score": 30,
+      "away_score": 36
     },
     {
       "game_id": "74855",
@@ -24195,13 +24227,13 @@
           "school": "George Stevens Academy",
           "home_away": "Away",
           "result": "Win",
-          "score": 40
+          "score": 42
         }
       ],
       "home": "Calais",
       "away": "George Stevens Academy",
       "home_score": 32,
-      "away_score": 40
+      "away_score": 42
     },
     {
       "game_id": "72125",
@@ -26097,18 +26129,20 @@
         {
           "school": "Central Aroostook Sr",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 81
         },
         {
           "school": "East Grand",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 28
         }
       ],
       "home": "Central Aroostook Sr",
-      "away": "East Grand"
+      "away": "East Grand",
+      "home_score": 81,
+      "away_score": 28
     },
     {
       "game_id": "75142",
@@ -28754,18 +28788,20 @@
         {
           "school": "Caribou",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 57
         },
         {
           "school": "Fort Kent Community",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 46
         }
       ],
       "home": "Caribou",
-      "away": "Fort Kent Community"
+      "away": "Fort Kent Community",
+      "home_score": 57,
+      "away_score": 46
     },
     {
       "game_id": "77566",
@@ -29308,18 +29344,20 @@
         {
           "school": "Presque Isle",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 90
         },
         {
           "school": "Houlton HS",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 16
         }
       ],
       "home": "Presque Isle",
-      "away": "Houlton HS"
+      "away": "Houlton HS",
+      "home_score": 90,
+      "away_score": 16
     },
     {
       "game_id": "77780",
@@ -30028,18 +30066,20 @@
         {
           "school": "Woodland Sr.",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 86
         },
         {
           "school": "Machias Memorial",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 65
         }
       ],
       "home": "Woodland Sr.",
-      "away": "Machias Memorial"
+      "away": "Machias Memorial",
+      "home_score": 86,
+      "away_score": 65
     },
     {
       "game_id": "77312",
@@ -31191,18 +31231,20 @@
         {
           "school": "Jonesport-Beals",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 62
         },
         {
           "school": "Sumner Memorial",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 43
         }
       ],
       "home": "Jonesport-Beals",
-      "away": "Sumner Memorial"
+      "away": "Sumner Memorial",
+      "home_score": 62,
+      "away_score": 43
     },
     {
       "game_id": "78601",
@@ -31245,45 +31287,20 @@
         {
           "school": "Jonesport-Beals",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 39
         },
         {
           "school": "Sumner Memorial",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 54
         }
       ],
       "home": "Jonesport-Beals",
-      "away": "Sumner Memorial"
-    },
-    {
-      "game_id": "78670",
-      "date": "2026-12-12",
-      "time": "7:00 PM",
-      "sport": "Girls Basketball",
-      "gender": "",
-      "level": "Varsity",
-      "type": "League",
-      "status": "Normal",
-      "site": "Hampden Academy",
-      "teams": [
-        {
-          "school": "Hampden Academy",
-          "home_away": "Home",
-          "result": "",
-          "score": null
-        },
-        {
-          "school": "Nokomis",
-          "home_away": "Away",
-          "result": "",
-          "score": null
-        }
-      ],
-      "home": "Hampden Academy",
-      "away": "Nokomis"
+      "away": "Sumner Memorial",
+      "home_score": 39,
+      "away_score": 54
     },
     {
       "game_id": "78787",
@@ -31367,9 +31384,63 @@
       "away": "Gorham"
     },
     {
+      "game_id": "78670",
+      "date": "2026-12-12",
+      "time": "7:00 PM",
+      "sport": "Girls Basketball",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "Hampden Academy",
+      "teams": [
+        {
+          "school": "Hampden Academy",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Nokomis",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Hampden Academy",
+      "away": "Nokomis"
+    },
+    {
+      "game_id": "79382",
+      "date": "2026-12-11",
+      "time": "6:30 PM",
+      "sport": "Girls Basketball",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "Oak Hill",
+      "teams": [
+        {
+          "school": "Oak Hill",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Dirigo",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Oak Hill",
+      "away": "Dirigo"
+    },
+    {
       "game_id": "76046",
       "date": "2026-12-23",
-      "time": "6:30 PM",
+      "time": "5:10 PM",
       "sport": "Ice Hockey",
       "gender": "Boys",
       "level": "Varsity",
@@ -31392,6 +31463,35 @@
       ],
       "home": "Bangor",
       "away": "Falmouth"
+    },
+    {
+      "game_id": "79379",
+      "date": "2026-12-04",
+      "time": "6:30 PM",
+      "sport": "Ice Hockey",
+      "gender": "Boys",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "Sawyer Arena",
+      "teams": [
+        {
+          "school": "John Bapst Memorial",
+          "home_away": "Home",
+          "result": "Win",
+          "score": 5
+        },
+        {
+          "school": "Houlton HS",
+          "home_away": "Away",
+          "result": "Loss",
+          "score": 0
+        }
+      ],
+      "home": "John Bapst Memorial",
+      "away": "Houlton HS",
+      "home_score": 5,
+      "away_score": 0
     },
     {
       "game_id": "78626",
@@ -32492,18 +32592,20 @@
         {
           "school": "Leavitt Area",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 5
         },
         {
           "school": "York",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 3
         }
       ],
       "home": "Leavitt Area",
-      "away": "York"
+      "away": "York",
+      "home_score": 5,
+      "away_score": 3
     },
     {
       "game_id": "73083",
@@ -32573,18 +32675,20 @@
         {
           "school": "Lewiston",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 4
         },
         {
           "school": "Leavitt Area",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 1
         }
       ],
       "home": "Lewiston",
-      "away": "Leavitt Area"
+      "away": "Leavitt Area",
+      "home_score": 4,
+      "away_score": 1
     },
     {
       "game_id": "73123",
@@ -32645,25 +32749,6 @@
       "away": "Cheverus",
       "home_score": 1,
       "away_score": 10
-    },
-    {
-      "game_id": "67575",
-      "date": "2026-12-09",
-      "time": "6:30 PM",
-      "sport": "Ice Hockey",
-      "gender": "Boys",
-      "level": "Varsity",
-      "type": "League",
-      "status": "Normal",
-      "site": "Sawyer Arena",
-      "teams": [
-        {
-          "school": "John Bapst Memorial",
-          "home_away": "Home",
-          "result": "",
-          "score": null
-        }
-      ]
     },
     {
       "game_id": "67577",
@@ -33957,18 +34042,20 @@
         {
           "school": "Edward Little",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 1
         },
         {
           "school": "Yarmouth",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 3
         }
       ],
       "home": "Edward Little",
-      "away": "Yarmouth"
+      "away": "Yarmouth",
+      "home_score": 1,
+      "away_score": 3
     },
     {
       "game_id": "63562",
