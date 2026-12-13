@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T03:23:26.894223+00:00",
+  "last_updated": "2026-12-13T15:46:36.245328+00:00",
   "games": [
     {
       "game_id": "71827",
@@ -11099,18 +11099,20 @@
         {
           "school": "Brewer",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 44
         },
         {
           "school": "Presque Isle",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 53
         }
       ],
       "home": "Brewer",
-      "away": "Presque Isle"
+      "away": "Presque Isle",
+      "home_score": 44,
+      "away_score": 53
     },
     {
       "game_id": "75311",
@@ -11182,18 +11184,20 @@
         {
           "school": "Brewer",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 53
         },
         {
           "school": "Presque Isle",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 48
         }
       ],
       "home": "Brewer",
-      "away": "Presque Isle"
+      "away": "Presque Isle",
+      "home_score": 53,
+      "away_score": 48
     },
     {
       "game_id": "75342",
@@ -23602,6 +23606,25 @@
       "away": "Greely"
     },
     {
+      "game_id": "63951",
+      "date": "2026-12-27",
+      "time": "",
+      "sport": "Girls Basketball",
+      "gender": "",
+      "level": "Varsity",
+      "type": "Tournament",
+      "status": "Normal",
+      "site": "Oyster River HS",
+      "teams": [
+        {
+          "school": "York",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        }
+      ]
+    },
+    {
       "game_id": "63952",
       "date": "2026-12-26",
       "time": "3:00 PM",
@@ -23671,18 +23694,20 @@
         {
           "school": "York",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 58
         },
         {
           "school": "Yarmouth",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 69
         }
       ],
       "home": "York",
-      "away": "Yarmouth"
+      "away": "Yarmouth",
+      "home_score": 58,
+      "away_score": 69
     },
     {
       "game_id": "63974",
@@ -30673,18 +30698,20 @@
         {
           "school": "Edward Little",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 9
         },
         {
           "school": "Winslow",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 2
         }
       ],
       "home": "Edward Little",
-      "away": "Winslow"
+      "away": "Winslow",
+      "home_score": 9,
+      "away_score": 2
     },
     {
       "game_id": "62676",
@@ -30810,18 +30837,20 @@
         {
           "school": "Edward Little",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 3
         },
         {
           "school": "Cape Elizabeth",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 2
         }
       ],
       "home": "Edward Little",
-      "away": "Cape Elizabeth"
+      "away": "Cape Elizabeth",
+      "home_score": 3,
+      "away_score": 2
     },
     {
       "game_id": "62692",
@@ -31865,6 +31894,33 @@
       "away": "Messalonskee"
     },
     {
+      "game_id": "78912",
+      "date": "2026-12-27",
+      "time": "1:00 PM",
+      "sport": "Ice Hockey",
+      "gender": "Boys",
+      "level": "Varsity",
+      "type": "Tournament",
+      "status": "Normal",
+      "site": "Rochester Ice Arena",
+      "teams": [
+        {
+          "school": "Spaulding (NH)",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "York",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Spaulding (NH)",
+      "away": "York"
+    },
+    {
       "game_id": "79379",
       "date": "2026-12-04",
       "time": "6:30 PM",
@@ -32633,18 +32689,20 @@
         {
           "school": "Falmouth",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 5
         },
         {
           "school": "Biddeford",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 2
         }
       ],
       "home": "Falmouth",
-      "away": "Biddeford"
+      "away": "Biddeford",
+      "home_score": 5,
+      "away_score": 2
     },
     {
       "game_id": "72691",

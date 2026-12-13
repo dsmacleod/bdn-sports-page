@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T03:23:26.894223+00:00",
+  "last_updated": "2026-12-13T15:46:36.245328+00:00",
   "season": "winter",
   "games": [
     {
@@ -5119,7 +5119,9 @@
       "away": "Presque Isle",
       "site": "Brewer High School Gym",
       "sport": "Boys Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 44,
+      "away_score": 53
     },
     {
       "game_id": "75311",
@@ -5160,7 +5162,9 @@
       "away": "Presque Isle",
       "site": "Brewer High School Gym",
       "sport": "Girls Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 53,
+      "away_score": 48
     },
     {
       "game_id": "75342",
@@ -11393,6 +11397,19 @@
       "gender": ""
     },
     {
+      "game_id": "63951",
+      "date": "2026-12-27",
+      "time": "",
+      "type": "Tournament",
+      "status": "Normal",
+      "level": "Varsity",
+      "home": "York",
+      "away": "",
+      "site": "Oyster River HS",
+      "sport": "Girls Basketball",
+      "gender": ""
+    },
+    {
       "game_id": "63952",
       "date": "2026-12-26",
       "time": "3:00 PM",
@@ -11431,7 +11448,9 @@
       "away": "Yarmouth",
       "site": "York High School",
       "sport": "Boys Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 58,
+      "away_score": 69
     },
     {
       "game_id": "63974",
@@ -14933,7 +14952,9 @@
       "away": "Winslow",
       "site": "Norway Savings Bank Arena",
       "sport": "Ice Hockey",
-      "gender": "Girls"
+      "gender": "Girls",
+      "home_score": 9,
+      "away_score": 2
     },
     {
       "game_id": "62676",
@@ -15000,7 +15021,9 @@
       "away": "Cape Elizabeth",
       "site": "Norway Savings Bank Arena",
       "sport": "Ice Hockey",
-      "gender": "Boys"
+      "gender": "Boys",
+      "home_score": 3,
+      "away_score": 2
     },
     {
       "game_id": "62692",
@@ -15526,6 +15549,19 @@
       "gender": "Boys"
     },
     {
+      "game_id": "78912",
+      "date": "2026-12-27",
+      "time": "1:00 PM",
+      "type": "Tournament",
+      "status": "Normal",
+      "level": "Varsity",
+      "home": "Spaulding (NH)",
+      "away": "York",
+      "site": "Rochester Ice Arena",
+      "sport": "Ice Hockey",
+      "gender": "Boys"
+    },
+    {
       "game_id": "79379",
       "date": "2026-12-04",
       "time": "6:30 PM",
@@ -15913,7 +15949,9 @@
       "away": "Biddeford",
       "site": "Family Ice",
       "sport": "Ice Hockey",
-      "gender": "Girls"
+      "gender": "Girls",
+      "home_score": 5,
+      "away_score": 2
     },
     {
       "game_id": "72691",
