@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T16:43:56.622346+00:00",
+  "last_updated": "2026-12-13T03:23:26.894223+00:00",
   "games": [
     {
       "game_id": "71827",
@@ -7160,18 +7160,20 @@
         {
           "school": "East Grand",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 12
         },
         {
           "school": "Wisdom HS",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 93
         }
       ],
       "home": "East Grand",
-      "away": "Wisdom HS"
+      "away": "Wisdom HS",
+      "home_score": 12,
+      "away_score": 93
     },
     {
       "game_id": "72501",
@@ -7836,18 +7838,20 @@
         {
           "school": "Schenck",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 63
         },
         {
           "school": "Woodland Sr.",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 25
         }
       ],
       "home": "Schenck",
-      "away": "Woodland Sr."
+      "away": "Woodland Sr.",
+      "home_score": 63,
+      "away_score": 25
     },
     {
       "game_id": "73254",
@@ -8361,18 +8365,20 @@
         {
           "school": "Katahdin HS",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 64
         },
         {
           "school": "Fort Fairfield HS",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 24
         }
       ],
       "home": "Katahdin HS",
-      "away": "Fort Fairfield HS"
+      "away": "Fort Fairfield HS",
+      "home_score": 64,
+      "away_score": 24
     },
     {
       "game_id": "73985",
@@ -8469,18 +8475,20 @@
         {
           "school": "Katahdin HS",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 47
         },
         {
           "school": "Fort Fairfield HS",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 45
         }
       ],
       "home": "Katahdin HS",
-      "away": "Fort Fairfield HS"
+      "away": "Fort Fairfield HS",
+      "home_score": 47,
+      "away_score": 45
     },
     {
       "game_id": "74004",
@@ -8635,18 +8643,20 @@
         {
           "school": "Boothbay Region",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 59
         },
         {
           "school": "Sacopee Valley",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 32
         }
       ],
       "home": "Boothbay Region",
-      "away": "Sacopee Valley"
+      "away": "Sacopee Valley",
+      "home_score": 59,
+      "away_score": 32
     },
     {
       "game_id": "74245",
@@ -8969,18 +8979,20 @@
         {
           "school": "Oceanside",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 58
         },
         {
           "school": "Leavitt Area",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 24
         }
       ],
       "home": "Oceanside",
-      "away": "Leavitt Area"
+      "away": "Leavitt Area",
+      "home_score": 58,
+      "away_score": 24
     },
     {
       "game_id": "74300",
@@ -9722,18 +9734,20 @@
         {
           "school": "North Haven Community",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 62
         },
         {
           "school": "Rangeley Lakes Regional",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 56
         }
       ],
       "home": "North Haven Community",
-      "away": "Rangeley Lakes Regional"
+      "away": "Rangeley Lakes Regional",
+      "home_score": 62,
+      "away_score": 56
     },
     {
       "game_id": "75142",
@@ -10220,18 +10234,20 @@
         {
           "school": "Vinalhaven",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 48
         },
         {
           "school": "Richmond HS",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 59
         }
       ],
       "home": "Vinalhaven",
-      "away": "Richmond HS"
+      "away": "Richmond HS",
+      "home_score": 48,
+      "away_score": 59
     },
     {
       "game_id": "74684",
@@ -10666,18 +10682,20 @@
         {
           "school": "Freeport",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 50
         },
         {
           "school": "Lake Region",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 52
         }
       ],
       "home": "Freeport",
-      "away": "Lake Region"
+      "away": "Lake Region",
+      "home_score": 50,
+      "away_score": 52
     },
     {
       "game_id": "75516",
@@ -11274,18 +11292,20 @@
         {
           "school": "Vinalhaven",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 42
         },
         {
           "school": "Richmond HS",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 25
         }
       ],
       "home": "Vinalhaven",
-      "away": "Richmond HS"
+      "away": "Richmond HS",
+      "home_score": 42,
+      "away_score": 25
     },
     {
       "game_id": "75363",
@@ -11776,18 +11796,20 @@
         {
           "school": "Ellsworth",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 74
         },
         {
           "school": "Belfast Area",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 42
         }
       ],
       "home": "Ellsworth",
-      "away": "Belfast Area"
+      "away": "Belfast Area",
+      "home_score": 74,
+      "away_score": 42
     },
     {
       "game_id": "76476",
@@ -12179,8 +12201,8 @@
     },
     {
       "game_id": "76107",
-      "date": "2026-12-14",
-      "time": "6:30 PM",
+      "date": "2026-12-12",
+      "time": "12:30 PM",
       "sport": "Boys Basketball",
       "gender": "",
       "level": "Varsity",
@@ -12191,18 +12213,20 @@
         {
           "school": "Dexter Regional",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 40
         },
         {
           "school": "Orono",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 61
         }
       ],
       "home": "Dexter Regional",
-      "away": "Orono"
+      "away": "Orono",
+      "home_score": 40,
+      "away_score": 61
     },
     {
       "game_id": "76366",
@@ -13417,18 +13441,20 @@
         {
           "school": "Ellsworth",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 41
         },
         {
           "school": "Belfast Area",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 45
         }
       ],
       "home": "Ellsworth",
-      "away": "Belfast Area"
+      "away": "Belfast Area",
+      "home_score": 41,
+      "away_score": 45
     },
     {
       "game_id": "77023",
@@ -14313,18 +14339,20 @@
         {
           "school": "Old Town",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 38
         },
         {
           "school": "Caribou",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 59
         }
       ],
       "home": "Old Town",
-      "away": "Caribou"
+      "away": "Caribou",
+      "home_score": 38,
+      "away_score": 59
     },
     {
       "game_id": "77835",
@@ -14367,18 +14395,20 @@
         {
           "school": "Old Town",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 33
         },
         {
           "school": "Caribou",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 68
         }
       ],
       "home": "Old Town",
-      "away": "Caribou"
+      "away": "Caribou",
+      "home_score": 33,
+      "away_score": 68
     },
     {
       "game_id": "77913",
@@ -15098,18 +15128,20 @@
         {
           "school": "Hall-Dale HS",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 17
         },
         {
           "school": "Wells",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 42
         }
       ],
       "home": "Hall-Dale HS",
-      "away": "Wells"
+      "away": "Wells",
+      "home_score": 17,
+      "away_score": 42
     },
     {
       "game_id": "78431",
@@ -15474,18 +15506,20 @@
         {
           "school": "John Bapst Memorial",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 52
         },
         {
           "school": "Fort Kent Community",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 56
         }
       ],
       "home": "John Bapst Memorial",
-      "away": "Fort Kent Community"
+      "away": "Fort Kent Community",
+      "home_score": 52,
+      "away_score": 56
     },
     {
       "game_id": "78503",
@@ -15725,18 +15759,20 @@
         {
           "school": "Hampden Academy",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 83
         },
         {
           "school": "Nokomis",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 17
         }
       ],
       "home": "Hampden Academy",
-      "away": "Nokomis"
+      "away": "Nokomis",
+      "home_score": 83,
+      "away_score": 17
     },
     {
       "game_id": "72123",
@@ -16447,18 +16483,20 @@
         {
           "school": "Orono",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 31
         },
         {
           "school": "Mattanawcook Academy",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 36
         }
       ],
       "home": "Orono",
-      "away": "Mattanawcook Academy"
+      "away": "Mattanawcook Academy",
+      "home_score": 31,
+      "away_score": 36
     },
     {
       "game_id": "72014",
@@ -16557,18 +16595,20 @@
         {
           "school": "Foxcroft Academy",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 54
         },
         {
           "school": "Maine Central Institute",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 4
         }
       ],
       "home": "Foxcroft Academy",
-      "away": "Maine Central Institute"
+      "away": "Maine Central Institute",
+      "home_score": 54,
+      "away_score": 4
     },
     {
       "game_id": "72033",
@@ -16640,18 +16680,20 @@
         {
           "school": "Foxcroft Academy",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 47
         },
         {
           "school": "Maine Central Institute",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 59
         }
       ],
       "home": "Foxcroft Academy",
-      "away": "Maine Central Institute"
+      "away": "Maine Central Institute",
+      "home_score": 47,
+      "away_score": 59
     },
     {
       "game_id": "72050",
@@ -17227,18 +17269,20 @@
         {
           "school": "Lisbon",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 48
         },
         {
           "school": "Winthrop",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 29
         }
       ],
       "home": "Lisbon",
-      "away": "Winthrop"
+      "away": "Winthrop",
+      "home_score": 48,
+      "away_score": 29
     },
     {
       "game_id": "71603",
@@ -17484,18 +17528,20 @@
         {
           "school": "Waterville",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 25
         },
         {
           "school": "Bucksport",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 41
         }
       ],
       "home": "Waterville",
-      "away": "Bucksport"
+      "away": "Bucksport",
+      "home_score": 25,
+      "away_score": 41
     },
     {
       "game_id": "71254",
@@ -17625,18 +17671,20 @@
         {
           "school": "Medomak Valley",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 62
         },
         {
           "school": "Gray-New Gloucester",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 43
         }
       ],
       "home": "Medomak Valley",
-      "away": "Gray-New Gloucester"
+      "away": "Gray-New Gloucester",
+      "home_score": 62,
+      "away_score": 43
     },
     {
       "game_id": "70090",
@@ -17822,18 +17870,20 @@
         {
           "school": "Calais",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 61
         },
         {
           "school": "Penobscot Valley",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 67
         }
       ],
       "home": "Calais",
-      "away": "Penobscot Valley"
+      "away": "Penobscot Valley",
+      "home_score": 61,
+      "away_score": 67
     },
     {
       "game_id": "70206",
@@ -18015,18 +18065,20 @@
         {
           "school": "Lewiston",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 70
         },
         {
           "school": "Oxford Hills",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 34
         }
       ],
       "home": "Lewiston",
-      "away": "Oxford Hills"
+      "away": "Oxford Hills",
+      "home_score": 70,
+      "away_score": 34
     },
     {
       "game_id": "71097",
@@ -18042,18 +18094,20 @@
         {
           "school": "Oxford Hills",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 21
         },
         {
           "school": "Lewiston",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 59
         }
       ],
       "home": "Oxford Hills",
-      "away": "Lewiston"
+      "away": "Lewiston",
+      "home_score": 21,
+      "away_score": 59
     },
     {
       "game_id": "71121",
@@ -18459,18 +18513,20 @@
         {
           "school": "Lawrence",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 46
         },
         {
           "school": "Skowhegan Area",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 65
         }
       ],
       "home": "Lawrence",
-      "away": "Skowhegan Area"
+      "away": "Skowhegan Area",
+      "home_score": 46,
+      "away_score": 65
     },
     {
       "game_id": "70994",
@@ -18658,18 +18714,20 @@
         {
           "school": "Bucksport",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 58
         },
         {
           "school": "Waterville",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 59
         }
       ],
       "home": "Bucksport",
-      "away": "Waterville"
+      "away": "Waterville",
+      "home_score": 58,
+      "away_score": 59
     },
     {
       "game_id": "69991",
@@ -19575,18 +19633,20 @@
         {
           "school": "Gray-New Gloucester",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 43
         },
         {
           "school": "Medomak Valley",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 20
         }
       ],
       "home": "Gray-New Gloucester",
-      "away": "Medomak Valley"
+      "away": "Medomak Valley",
+      "home_score": 43,
+      "away_score": 20
     },
     {
       "game_id": "70613",
@@ -19772,18 +19832,20 @@
         {
           "school": "Lincoln Academy",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 29
         },
         {
           "school": "Cape Elizabeth",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 44
         }
       ],
       "home": "Lincoln Academy",
-      "away": "Cape Elizabeth"
+      "away": "Cape Elizabeth",
+      "home_score": 29,
+      "away_score": 44
     },
     {
       "game_id": "70761",
@@ -20193,18 +20255,20 @@
         {
           "school": "Skowhegan Area",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 56
         },
         {
           "school": "Lawrence",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 63
         }
       ],
       "home": "Skowhegan Area",
-      "away": "Lawrence"
+      "away": "Lawrence",
+      "home_score": 56,
+      "away_score": 63
     },
     {
       "game_id": "69585",
@@ -20361,18 +20425,20 @@
         {
           "school": "Traip Academy",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 24
         },
         {
           "school": "Spruce Mountain",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 78
         }
       ],
       "home": "Traip Academy",
-      "away": "Spruce Mountain"
+      "away": "Spruce Mountain",
+      "home_score": 24,
+      "away_score": 78
     },
     {
       "game_id": "69615",
@@ -20583,18 +20649,20 @@
         {
           "school": "Madison High School",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 41
         },
         {
           "school": "Mt. Abram",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 39
         }
       ],
       "home": "Madison High School",
-      "away": "Mt. Abram"
+      "away": "Mt. Abram",
+      "home_score": 41,
+      "away_score": 39
     },
     {
       "game_id": "69773",
@@ -20826,18 +20894,20 @@
         {
           "school": "East Grand",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 26
         },
         {
           "school": "Wisdom HS",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 64
         }
       ],
       "home": "East Grand",
-      "away": "Wisdom HS"
+      "away": "Wisdom HS",
+      "home_score": 26,
+      "away_score": 64
     },
     {
       "game_id": "69066",
@@ -21471,18 +21541,20 @@
         {
           "school": "Deer Isle-Stonington",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 48
         },
         {
           "school": "Narraguagus Sr",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 81
         }
       ],
       "home": "Deer Isle-Stonington",
-      "away": "Narraguagus Sr"
+      "away": "Narraguagus Sr",
+      "home_score": 48,
+      "away_score": 81
     },
     {
       "game_id": "68968",
@@ -21666,18 +21738,20 @@
         {
           "school": "Deer Isle-Stonington",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 42
         },
         {
           "school": "Narraguagus Sr",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 36
         }
       ],
       "home": "Deer Isle-Stonington",
-      "away": "Narraguagus Sr"
+      "away": "Narraguagus Sr",
+      "home_score": 42,
+      "away_score": 36
     },
     {
       "game_id": "69004",
@@ -21834,18 +21908,20 @@
         {
           "school": "Traip Academy",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 27
         },
         {
           "school": "Spruce Mountain",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 78
         }
       ],
       "home": "Traip Academy",
-      "away": "Spruce Mountain"
+      "away": "Spruce Mountain",
+      "home_score": 27,
+      "away_score": 78
     },
     {
       "game_id": "69448",
@@ -22085,18 +22161,20 @@
         {
           "school": "Mt. Ararat",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 59
         },
         {
           "school": "Fryeburg Academy",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 50
         }
       ],
       "home": "Mt. Ararat",
-      "away": "Fryeburg Academy"
+      "away": "Fryeburg Academy",
+      "home_score": 59,
+      "away_score": 50
     },
     {
       "game_id": "66409",
@@ -22307,18 +22385,20 @@
         {
           "school": "Cape Elizabeth",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 64
         },
         {
           "school": "Lincoln Academy",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 51
         }
       ],
       "home": "Cape Elizabeth",
-      "away": "Lincoln Academy"
+      "away": "Lincoln Academy",
+      "home_score": 64,
+      "away_score": 51
     },
     {
       "game_id": "66558",
@@ -22473,18 +22553,20 @@
         {
           "school": "Cony HS",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 87
         },
         {
           "school": "Gardiner Area",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 65
         }
       ],
       "home": "Cony HS",
-      "away": "Gardiner Area"
+      "away": "Gardiner Area",
+      "home_score": 87,
+      "away_score": 65
     },
     {
       "game_id": "63299",
@@ -22668,18 +22750,20 @@
         {
           "school": "Sacopee Valley",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 17
         },
         {
           "school": "Boothbay Region",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 60
         }
       ],
       "home": "Sacopee Valley",
-      "away": "Boothbay Region"
+      "away": "Boothbay Region",
+      "home_score": 17,
+      "away_score": 60
     },
     {
       "game_id": "66095",
@@ -23029,18 +23113,20 @@
         {
           "school": "Nokomis",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 37
         },
         {
           "school": "Hampden Academy",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 47
         }
       ],
       "home": "Nokomis",
-      "away": "Hampden Academy"
+      "away": "Hampden Academy",
+      "home_score": 37,
+      "away_score": 47
     },
     {
       "game_id": "63394",
@@ -23753,18 +23839,20 @@
         {
           "school": "Messalonskee",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 42
         },
         {
           "school": "Brunswick",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 58
         }
       ],
       "home": "Messalonskee",
-      "away": "Brunswick"
+      "away": "Brunswick",
+      "home_score": 42,
+      "away_score": 58
     },
     {
       "game_id": "62881",
@@ -23948,18 +24036,20 @@
         {
           "school": "Southern Aroostook",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 21
         },
         {
           "school": "Madawaska HS",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 81
         }
       ],
       "home": "Southern Aroostook",
-      "away": "Madawaska HS"
+      "away": "Madawaska HS",
+      "home_score": 21,
+      "away_score": 81
     },
     {
       "game_id": "62923",
@@ -24253,18 +24343,20 @@
         {
           "school": "Southern Aroostook",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 31
         },
         {
           "school": "Madawaska HS",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 24
         }
       ],
       "home": "Southern Aroostook",
-      "away": "Madawaska HS"
+      "away": "Madawaska HS",
+      "home_score": 31,
+      "away_score": 24
     },
     {
       "game_id": "63033",
@@ -24531,18 +24623,20 @@
         {
           "school": "Winslow",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 42
         },
         {
           "school": "Mount View",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 60
         }
       ],
       "home": "Winslow",
-      "away": "Mount View"
+      "away": "Mount View",
+      "home_score": 42,
+      "away_score": 60
     },
     {
       "game_id": "62715",
@@ -24836,18 +24930,20 @@
         {
           "school": "Fort Kent Community",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 23
         },
         {
           "school": "Stearns Sr.",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 62
         }
       ],
       "home": "Fort Kent Community",
-      "away": "Stearns Sr."
+      "away": "Stearns Sr.",
+      "home_score": 23,
+      "away_score": 62
     },
     {
       "game_id": "67591",
@@ -25031,18 +25127,20 @@
         {
           "school": "Fort Kent Community",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 74
         },
         {
           "school": "Stearns Sr.",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 62
         }
       ],
       "home": "Fort Kent Community",
-      "away": "Stearns Sr."
+      "away": "Stearns Sr.",
+      "home_score": 74,
+      "away_score": 62
     },
     {
       "game_id": "67656",
@@ -26232,18 +26330,20 @@
         {
           "school": "Fryeburg Academy",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 38
         },
         {
           "school": "Mt. Ararat",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 35
         }
       ],
       "home": "Fryeburg Academy",
-      "away": "Mt. Ararat"
+      "away": "Mt. Ararat",
+      "home_score": 38,
+      "away_score": 35
     },
     {
       "game_id": "67227",
@@ -26479,18 +26579,20 @@
         {
           "school": "Massabesic",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 20
         },
         {
           "school": "Gorham",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 35
         }
       ],
       "home": "Massabesic",
-      "away": "Gorham"
+      "away": "Gorham",
+      "home_score": 20,
+      "away_score": 35
     },
     {
       "game_id": "67748",
@@ -26734,18 +26836,20 @@
         {
           "school": "Lee Academy",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 26
         },
         {
           "school": "Shead",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 34
         }
       ],
       "home": "Lee Academy",
-      "away": "Shead"
+      "away": "Shead",
+      "home_score": 26,
+      "away_score": 34
     },
     {
       "game_id": "67840",
@@ -27039,18 +27143,20 @@
         {
           "school": "Easton Senior",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 72
         },
         {
           "school": "Ashland District",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 32
         }
       ],
       "home": "Easton Senior",
-      "away": "Ashland District"
+      "away": "Ashland District",
+      "home_score": 72,
+      "away_score": 32
     },
     {
       "game_id": "67938",
@@ -27149,18 +27255,20 @@
         {
           "school": "Easton Senior",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 48
         },
         {
           "school": "Ashland District",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 36
         }
       ],
       "home": "Easton Senior",
-      "away": "Ashland District"
+      "away": "Ashland District",
+      "home_score": 48,
+      "away_score": 36
     },
     {
       "game_id": "67950",
@@ -27902,18 +28010,20 @@
         {
           "school": "Camden Hills Regional",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 42
         },
         {
           "school": "Bangor",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 70
         }
       ],
       "home": "Camden Hills Regional",
-      "away": "Bangor"
+      "away": "Bangor",
+      "home_score": 42,
+      "away_score": 70
     },
     {
       "game_id": "68221",
@@ -27985,18 +28095,20 @@
         {
           "school": "Greely",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 73
         },
         {
           "school": "Poland Regional",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 83
         }
       ],
       "home": "Greely",
-      "away": "Poland Regional"
+      "away": "Poland Regional",
+      "home_score": 73,
+      "away_score": 83
     },
     {
       "game_id": "68237",
@@ -28236,18 +28348,20 @@
         {
           "school": "Edward Little",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 45
         },
         {
           "school": "Mt. Blue",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 44
         }
       ],
       "home": "Edward Little",
-      "away": "Mt. Blue"
+      "away": "Mt. Blue",
+      "home_score": 45,
+      "away_score": 44
     },
     {
       "game_id": "68358",
@@ -28377,18 +28491,20 @@
         {
           "school": "Poland Regional",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 51
         },
         {
           "school": "Greely",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 59
         }
       ],
       "home": "Poland Regional",
-      "away": "Greely"
+      "away": "Greely",
+      "home_score": 51,
+      "away_score": 59
     },
     {
       "game_id": "68379",
@@ -28680,18 +28796,20 @@
         {
           "school": "Telstar Regional",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 22
         },
         {
           "school": "Valley HS",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 67
         }
       ],
       "home": "Telstar Regional",
-      "away": "Valley HS"
+      "away": "Valley HS",
+      "home_score": 22,
+      "away_score": 67
     },
     {
       "game_id": "68537",
@@ -28873,18 +28991,20 @@
         {
           "school": "Telstar Regional",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 22
         },
         {
           "school": "Valley HS",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 78
         }
       ],
       "home": "Telstar Regional",
-      "away": "Valley HS"
+      "away": "Valley HS",
+      "home_score": 22,
+      "away_score": 78
     },
     {
       "game_id": "68574",
@@ -29657,18 +29777,20 @@
         {
           "school": "Cheverus",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 10
         },
         {
           "school": "York",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 1
         }
       ],
       "home": "Cheverus",
-      "away": "York"
+      "away": "York",
+      "home_score": 10,
+      "away_score": 1
     },
     {
       "game_id": "67374",
@@ -29821,18 +29943,20 @@
         {
           "school": "Lewiston",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 9
         },
         {
           "school": "Bangor",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 0
         }
       ],
       "home": "Lewiston",
-      "away": "Bangor"
+      "away": "Bangor",
+      "home_score": 9,
+      "away_score": 0
     },
     {
       "game_id": "67485",
@@ -30097,18 +30221,20 @@
         {
           "school": "Gorham",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 7
         },
         {
           "school": "Brunswick",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 1
         }
       ],
       "home": "Gorham",
-      "away": "Brunswick"
+      "away": "Brunswick",
+      "home_score": 7,
+      "away_score": 1
     },
     {
       "game_id": "62753",
@@ -30794,18 +30920,20 @@
         {
           "school": "York",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 3
         },
         {
           "school": "Greely",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 7
         }
       ],
       "home": "York",
-      "away": "Greely"
+      "away": "Greely",
+      "home_score": 3,
+      "away_score": 7
     },
     {
       "game_id": "63069",
@@ -31408,18 +31536,20 @@
         {
           "school": "Thornton Academy",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 5
         },
         {
           "school": "Hampden Academy",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 2
         }
       ],
       "home": "Thornton Academy",
-      "away": "Hampden Academy"
+      "away": "Hampden Academy",
+      "home_score": 5,
+      "away_score": 2
     },
     {
       "game_id": "69553",
@@ -32219,18 +32349,20 @@
         {
           "school": "Greely",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 0
         },
         {
           "school": "Lewiston",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 11
         }
       ],
       "home": "Greely",
-      "away": "Lewiston"
+      "away": "Lewiston",
+      "home_score": 0,
+      "away_score": 11
     },
     {
       "game_id": "75788",
@@ -32930,18 +33062,20 @@
         {
           "school": "Scarborough",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 2
         },
         {
           "school": "Leavitt Area",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 4
         }
       ],
       "home": "Scarborough",
-      "away": "Leavitt Area"
+      "away": "Leavitt Area",
+      "home_score": 2,
+      "away_score": 4
     },
     {
       "game_id": "73085",
