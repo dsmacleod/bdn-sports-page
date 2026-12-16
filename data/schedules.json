@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T05:17:19.630373+00:00",
+  "last_updated": "2026-12-16T13:19:43.219141+00:00",
   "season": "winter",
   "games": [
     {
@@ -6149,7 +6149,9 @@
       "away": "Ellsworth",
       "site": "Cross Insurance Center",
       "sport": "Boys Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 36,
+      "away_score": 56
     },
     {
       "game_id": "76478",
@@ -6328,7 +6330,9 @@
       "away": "Deering",
       "site": "Marshwood High School Gym",
       "sport": "Boys Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 32,
+      "away_score": 53
     },
     {
       "game_id": "76370",
@@ -9967,7 +9971,9 @@
       "away": "Machias Memorial",
       "site": "Shead High School",
       "sport": "Girls Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 25,
+      "away_score": 74
     },
     {
       "game_id": "67842",
@@ -14432,7 +14438,9 @@
       "away": "Gorham",
       "site": "Biddeford High School - Tiger Gym",
       "sport": "Boys Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 40,
+      "away_score": 47
     },
     {
       "game_id": "69264",
@@ -15173,7 +15181,9 @@
       "away": "Skowhegan Area",
       "site": "Bangor High School",
       "sport": "Boys Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 57,
+      "away_score": 46
     },
     {
       "game_id": "67517",
@@ -15531,6 +15541,32 @@
       "away_score": 62
     },
     {
+      "game_id": "80313",
+      "date": "2026-12-19",
+      "time": "4:30 PM",
+      "type": "League",
+      "status": "Normal",
+      "level": "Varsity",
+      "home": "John Bapst Memorial",
+      "away": "Presque Isle",
+      "site": "TBA",
+      "sport": "Boys Basketball",
+      "gender": ""
+    },
+    {
+      "game_id": "80315",
+      "date": "2026-12-19",
+      "time": "3:00 PM",
+      "type": "League",
+      "status": "Normal",
+      "level": "Varsity",
+      "home": "John Bapst Memorial",
+      "away": "Presque Isle",
+      "site": "TBA",
+      "sport": "Girls Basketball",
+      "gender": ""
+    },
+    {
       "game_id": "78787",
       "date": "2026-12-11",
       "time": "7:00 PM",
@@ -15600,28 +15636,15 @@
       "gender": ""
     },
     {
-      "game_id": "79557",
+      "game_id": "79559",
       "date": "2026-12-05",
       "time": "4:00 PM",
       "type": "League",
       "status": "Normal",
       "level": "Varsity",
       "home": "John Bapst Memorial",
-      "away": "",
-      "site": "TBA",
-      "sport": "Boys Basketball",
-      "gender": ""
-    },
-    {
-      "game_id": "79559",
-      "date": "2026-12-11",
-      "time": "4:00 PM",
-      "type": "League",
-      "status": "Normal",
-      "level": "Varsity",
-      "home": "John Bapst Memorial",
       "away": "Fort Kent Community",
-      "site": "TBA",
+      "site": "Cross Insurance Center",
       "sport": "Boys Basketball",
       "gender": "",
       "home_score": 52,

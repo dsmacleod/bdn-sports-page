@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T05:17:19.630373+00:00",
+  "last_updated": "2026-12-16T13:19:43.219141+00:00",
   "games": [
     {
       "game_id": "73092",
@@ -13295,18 +13295,20 @@
         {
           "school": "John Bapst Memorial",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 36
         },
         {
           "school": "Ellsworth",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 56
         }
       ],
       "home": "John Bapst Memorial",
-      "away": "Ellsworth"
+      "away": "Ellsworth",
+      "home_score": 36,
+      "away_score": 56
     },
     {
       "game_id": "76478",
@@ -13656,18 +13658,20 @@
         {
           "school": "Marshwood",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 32
         },
         {
           "school": "Deering",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 53
         }
       ],
       "home": "Marshwood",
-      "away": "Deering"
+      "away": "Deering",
+      "home_score": 32,
+      "away_score": 53
     },
     {
       "game_id": "76370",
@@ -20889,18 +20893,20 @@
         {
           "school": "Shead",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 25
         },
         {
           "school": "Machias Memorial",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 74
         }
       ],
       "home": "Shead",
-      "away": "Machias Memorial"
+      "away": "Machias Memorial",
+      "home_score": 25,
+      "away_score": 74
     },
     {
       "game_id": "67842",
@@ -29756,18 +29762,20 @@
         {
           "school": "Biddeford",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 40
         },
         {
           "school": "Gorham",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 47
         }
       ],
       "home": "Biddeford",
-      "away": "Gorham"
+      "away": "Gorham",
+      "home_score": 40,
+      "away_score": 47
     },
     {
       "game_id": "69264",
@@ -31239,18 +31247,20 @@
         {
           "school": "Bangor",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 57
         },
         {
           "school": "Skowhegan Area",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 46
         }
       ],
       "home": "Bangor",
-      "away": "Skowhegan Area"
+      "away": "Skowhegan Area",
+      "home_score": 57,
+      "away_score": 46
     },
     {
       "game_id": "67517",
@@ -31958,6 +31968,60 @@
       "away_score": 62
     },
     {
+      "game_id": "80313",
+      "date": "2026-12-19",
+      "time": "4:30 PM",
+      "sport": "Boys Basketball",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "TBA",
+      "teams": [
+        {
+          "school": "John Bapst Memorial",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Presque Isle",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "John Bapst Memorial",
+      "away": "Presque Isle"
+    },
+    {
+      "game_id": "80315",
+      "date": "2026-12-19",
+      "time": "3:00 PM",
+      "sport": "Girls Basketball",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "TBA",
+      "teams": [
+        {
+          "school": "John Bapst Memorial",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Presque Isle",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "John Bapst Memorial",
+      "away": "Presque Isle"
+    },
+    {
       "game_id": "78787",
       "date": "2026-12-11",
       "time": "7:00 PM",
@@ -32097,7 +32161,7 @@
       "away": "Nokomis"
     },
     {
-      "game_id": "79557",
+      "game_id": "79559",
       "date": "2026-12-05",
       "time": "4:00 PM",
       "sport": "Boys Basketball",
@@ -32105,26 +32169,7 @@
       "level": "Varsity",
       "type": "League",
       "status": "Normal",
-      "site": "TBA",
-      "teams": [
-        {
-          "school": "John Bapst Memorial",
-          "home_away": "Home",
-          "result": "",
-          "score": null
-        }
-      ]
-    },
-    {
-      "game_id": "79559",
-      "date": "2026-12-11",
-      "time": "4:00 PM",
-      "sport": "Boys Basketball",
-      "gender": "",
-      "level": "Varsity",
-      "type": "League",
-      "status": "Normal",
-      "site": "TBA",
+      "site": "Cross Insurance Center",
       "teams": [
         {
           "school": "John Bapst Memorial",
