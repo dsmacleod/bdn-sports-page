@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T13:19:43.219141+00:00",
+  "last_updated": "2026-12-16T20:27:57.320856+00:00",
   "games": [
     {
       "game_id": "73092",
@@ -7374,18 +7374,20 @@
         {
           "school": "Westbrook",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 35
         },
         {
           "school": "Windham",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 61
         }
       ],
       "home": "Westbrook",
-      "away": "Windham"
+      "away": "Windham",
+      "home_score": 35,
+      "away_score": 61
     },
     {
       "game_id": "73427",
@@ -8744,7 +8746,7 @@
     {
       "game_id": "72014",
       "date": "2026-12-17",
-      "time": "7:00 PM",
+      "time": "6:30 PM",
       "sport": "Girls Basketball",
       "gender": "",
       "level": "Varsity",
@@ -16532,7 +16534,7 @@
     {
       "game_id": "78023",
       "date": "2026-12-16",
-      "time": "7:00 PM",
+      "time": "6:00 PM",
       "sport": "Boys Basketball",
       "gender": "",
       "level": "Varsity",
@@ -17475,18 +17477,20 @@
         {
           "school": "Mt. Ararat",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 53
         },
         {
           "school": "Mt. Blue",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 35
         }
       ],
       "home": "Mt. Ararat",
-      "away": "Mt. Blue"
+      "away": "Mt. Blue",
+      "home_score": 53,
+      "away_score": 35
     },
     {
       "game_id": "66411",
@@ -20680,7 +20684,7 @@
     },
     {
       "game_id": "67812",
-      "date": "2026-12-18",
+      "date": "2026-12-17",
       "time": "5:30 PM",
       "sport": "Girls Basketball",
       "gender": "",
@@ -23081,18 +23085,20 @@
         {
           "school": "Deering",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 31
         },
         {
           "school": "Westbrook",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 57
         }
       ],
       "home": "Deering",
-      "away": "Westbrook"
+      "away": "Westbrook",
+      "home_score": 31,
+      "away_score": 57
     },
     {
       "game_id": "68533",
@@ -23180,33 +23186,6 @@
       "away": "Richmond HS",
       "home_score": 54,
       "away_score": 41
-    },
-    {
-      "game_id": "68539",
-      "date": "2026-12-16",
-      "time": "6:30 PM",
-      "sport": "Boys Basketball",
-      "gender": "",
-      "level": "Varsity",
-      "type": "League",
-      "status": "Normal",
-      "site": "Forest Hills",
-      "teams": [
-        {
-          "school": "Forest Hills Consolidated",
-          "home_away": "Home",
-          "result": "",
-          "score": null
-        },
-        {
-          "school": "Valley HS",
-          "home_away": "Away",
-          "result": "",
-          "score": null
-        }
-      ],
-      "home": "Forest Hills Consolidated",
-      "away": "Valley HS"
     },
     {
       "game_id": "68541",
@@ -23404,33 +23383,6 @@
       "away": "Richmond HS",
       "home_score": 73,
       "away_score": 19
-    },
-    {
-      "game_id": "68576",
-      "date": "2026-12-16",
-      "time": "5:00 PM",
-      "sport": "Girls Basketball",
-      "gender": "",
-      "level": "Varsity",
-      "type": "League",
-      "status": "Normal",
-      "site": "Forest Hills",
-      "teams": [
-        {
-          "school": "Forest Hills Consolidated",
-          "home_away": "Home",
-          "result": "",
-          "score": null
-        },
-        {
-          "school": "Valley HS",
-          "home_away": "Away",
-          "result": "",
-          "score": null
-        }
-      ],
-      "home": "Forest Hills Consolidated",
-      "away": "Valley HS"
     },
     {
       "game_id": "68578",
@@ -27274,18 +27226,20 @@
         {
           "school": "York",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 38
         },
         {
           "school": "Gray-New Gloucester",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 66
         }
       ],
       "home": "York",
-      "away": "Gray-New Gloucester"
+      "away": "Gray-New Gloucester",
+      "home_score": 38,
+      "away_score": 66
     },
     {
       "game_id": "70605",
@@ -32022,6 +31976,33 @@
       "away": "Presque Isle"
     },
     {
+      "game_id": "80410",
+      "date": "2026-12-16",
+      "time": "",
+      "sport": "Boys Basketball",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "Islesboro Central School",
+      "teams": [
+        {
+          "school": "Islesboro Central",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "North Haven Community",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Islesboro Central",
+      "away": "North Haven Community"
+    },
+    {
       "game_id": "78787",
       "date": "2026-12-11",
       "time": "7:00 PM",
@@ -32049,33 +32030,6 @@
       "away": "Deering",
       "home_score": 48,
       "away_score": 40
-    },
-    {
-      "game_id": "78794",
-      "date": "2026-12-22",
-      "time": "7:00 PM",
-      "sport": "Boys Basketball",
-      "gender": "",
-      "level": "Varsity",
-      "type": "League",
-      "status": "Normal",
-      "site": "Westbrook High School",
-      "teams": [
-        {
-          "school": "Westbrook",
-          "home_away": "Home",
-          "result": "",
-          "score": null
-        },
-        {
-          "school": "Noble",
-          "home_away": "Away",
-          "result": "",
-          "score": null
-        }
-      ],
-      "home": "Westbrook",
-      "away": "Noble"
     },
     {
       "game_id": "78801",
@@ -35870,18 +35824,20 @@
         {
           "school": "Lake Region",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 6
         },
         {
           "school": "Windham",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 4
         }
       ],
       "home": "Lake Region",
-      "away": "Windham"
+      "away": "Windham",
+      "home_score": 6,
+      "away_score": 4
     },
     {
       "game_id": "74961",

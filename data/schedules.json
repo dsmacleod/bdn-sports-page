@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T13:19:43.219141+00:00",
+  "last_updated": "2026-12-16T20:27:57.320856+00:00",
   "season": "winter",
   "games": [
     {
@@ -3182,7 +3182,9 @@
       "away": "Windham",
       "site": "Westbrook High School",
       "sport": "Boys Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 35,
+      "away_score": 61
     },
     {
       "game_id": "73427",
@@ -3869,7 +3871,7 @@
     {
       "game_id": "72014",
       "date": "2026-12-17",
-      "time": "7:00 PM",
+      "time": "6:30 PM",
       "type": "League",
       "status": "Normal",
       "level": "Varsity",
@@ -7765,7 +7767,7 @@
     {
       "game_id": "78023",
       "date": "2026-12-16",
-      "time": "7:00 PM",
+      "time": "6:00 PM",
       "type": "League",
       "status": "Normal",
       "level": "Varsity",
@@ -8245,7 +8247,9 @@
       "away": "Mt. Blue",
       "site": "Mt. Ararat High School",
       "sport": "Girls Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 53,
+      "away_score": 35
     },
     {
       "game_id": "66411",
@@ -9859,7 +9863,7 @@
     },
     {
       "game_id": "67812",
-      "date": "2026-12-18",
+      "date": "2026-12-17",
       "time": "5:30 PM",
       "type": "League",
       "status": "Normal",
@@ -11067,7 +11071,9 @@
       "away": "Westbrook",
       "site": "DHS Gym",
       "sport": "Girls Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 31,
+      "away_score": 57
     },
     {
       "game_id": "68533",
@@ -11113,19 +11119,6 @@
       "gender": "",
       "home_score": 54,
       "away_score": 41
-    },
-    {
-      "game_id": "68539",
-      "date": "2026-12-16",
-      "time": "6:30 PM",
-      "type": "League",
-      "status": "Normal",
-      "level": "Varsity",
-      "home": "Forest Hills Consolidated",
-      "away": "Valley HS",
-      "site": "Forest Hills",
-      "sport": "Boys Basketball",
-      "gender": ""
     },
     {
       "game_id": "68541",
@@ -11225,19 +11218,6 @@
       "gender": "",
       "home_score": 73,
       "away_score": 19
-    },
-    {
-      "game_id": "68576",
-      "date": "2026-12-16",
-      "time": "5:00 PM",
-      "type": "League",
-      "status": "Normal",
-      "level": "Varsity",
-      "home": "Forest Hills Consolidated",
-      "away": "Valley HS",
-      "site": "Forest Hills",
-      "sport": "Girls Basketball",
-      "gender": ""
     },
     {
       "game_id": "68578",
@@ -13182,7 +13162,9 @@
       "away": "Gray-New Gloucester",
       "site": "York High School",
       "sport": "Girls Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 38,
+      "away_score": 66
     },
     {
       "game_id": "70605",
@@ -15567,6 +15549,19 @@
       "gender": ""
     },
     {
+      "game_id": "80410",
+      "date": "2026-12-16",
+      "time": "",
+      "type": "League",
+      "status": "Normal",
+      "level": "Varsity",
+      "home": "Islesboro Central",
+      "away": "North Haven Community",
+      "site": "Islesboro Central School",
+      "sport": "Boys Basketball",
+      "gender": ""
+    },
+    {
       "game_id": "78787",
       "date": "2026-12-11",
       "time": "7:00 PM",
@@ -15580,19 +15575,6 @@
       "gender": "",
       "home_score": 48,
       "away_score": 40
-    },
-    {
-      "game_id": "78794",
-      "date": "2026-12-22",
-      "time": "7:00 PM",
-      "type": "League",
-      "status": "Normal",
-      "level": "Varsity",
-      "home": "Westbrook",
-      "away": "Noble",
-      "site": "Westbrook High School",
-      "sport": "Boys Basketball",
-      "gender": ""
     },
     {
       "game_id": "78801",
@@ -17494,7 +17476,9 @@
       "away": "Windham",
       "site": "Bridgton Academy Ice Arena",
       "sport": "Ice Hockey",
-      "gender": "Boys"
+      "gender": "Boys",
+      "home_score": 6,
+      "away_score": 4
     },
     {
       "game_id": "74961",
