@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T08:15:26.304725+00:00",
+  "last_updated": "2026-12-17T17:22:12.511001+00:00",
   "season": "winter",
   "games": [
     {
@@ -3673,7 +3673,7 @@
     {
       "game_id": "72018",
       "date": "2026-12-29",
-      "time": "7:00 PM",
+      "time": "1:30 PM",
       "type": "League",
       "status": "Normal",
       "level": "Varsity",
@@ -5586,7 +5586,9 @@
       "away": "Wiscasset HS",
       "site": "Penobscot Christian",
       "sport": "Boys Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 44,
+      "away_score": 74
     },
     {
       "game_id": "75467",
@@ -6092,7 +6094,9 @@
       "away": "Wiscasset HS",
       "site": "EMSA",
       "sport": "Girls Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 27,
+      "away_score": 34
     },
     {
       "game_id": "76401",
@@ -11310,7 +11314,9 @@
       "away": "Shead",
       "site": "Jonesport-Beals HS",
       "sport": "Boys Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 79,
+      "away_score": 29
     },
     {
       "game_id": "68612",
@@ -11958,7 +11964,9 @@
       "away": "Penobscot Valley",
       "site": "Guilford",
       "sport": "Boys Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 39,
+      "away_score": 54
     },
     {
       "game_id": "70191",
@@ -16259,7 +16267,9 @@
       "away": "Cheverus",
       "site": "Dover Ice Arena",
       "sport": "Ice Hockey",
-      "gender": "Boys"
+      "gender": "Boys",
+      "home_score": 0,
+      "away_score": 4
     },
     {
       "game_id": "67696",

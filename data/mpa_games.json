@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T08:15:26.304725+00:00",
+  "last_updated": "2026-12-17T17:22:12.511001+00:00",
   "games": [
     {
       "game_id": "73092",
@@ -8352,7 +8352,7 @@
     {
       "game_id": "72018",
       "date": "2026-12-29",
-      "time": "7:00 PM",
+      "time": "1:30 PM",
       "sport": "Girls Basketball",
       "gender": "",
       "level": "Varsity",
@@ -12158,18 +12158,20 @@
         {
           "school": "Penobscot Christian",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 44
         },
         {
           "school": "Wiscasset HS",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 74
         }
       ],
       "home": "Penobscot Christian",
-      "away": "Wiscasset HS"
+      "away": "Wiscasset HS",
+      "home_score": 44,
+      "away_score": 74
     },
     {
       "game_id": "75467",
@@ -13168,18 +13170,20 @@
         {
           "school": "Penobscot Christian",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 27
         },
         {
           "school": "Wiscasset HS",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 34
         }
       ],
       "home": "Penobscot Christian",
-      "away": "Wiscasset HS"
+      "away": "Wiscasset HS",
+      "home_score": 27,
+      "away_score": 34
     },
     {
       "game_id": "76401",
@@ -23534,18 +23538,20 @@
         {
           "school": "Jonesport-Beals",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 79
         },
         {
           "school": "Shead",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 29
         }
       ],
       "home": "Jonesport-Beals",
-      "away": "Shead"
+      "away": "Shead",
+      "home_score": 79,
+      "away_score": 29
     },
     {
       "game_id": "68612",
@@ -24826,18 +24832,20 @@
         {
           "school": "Piscataquis Community",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 39
         },
         {
           "school": "Penobscot Valley",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 54
         }
       ],
       "home": "Piscataquis Community",
-      "away": "Penobscot Valley"
+      "away": "Penobscot Valley",
+      "home_score": 39,
+      "away_score": 54
     },
     {
       "game_id": "70191",
@@ -33361,18 +33369,20 @@
         {
           "school": "Marshwood",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 0
         },
         {
           "school": "Cheverus",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 4
         }
       ],
       "home": "Marshwood",
-      "away": "Cheverus"
+      "away": "Cheverus",
+      "home_score": 0,
+      "away_score": 4
     },
     {
       "game_id": "67696",
