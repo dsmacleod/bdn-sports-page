@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T07:55:43.320033+00:00",
+  "last_updated": "2026-12-18T16:58:27.057652+00:00",
   "season": "winter",
   "games": [
     {
@@ -4345,7 +4345,7 @@
       "level": "Varsity",
       "home": "Greenville",
       "away": "Vinalhaven",
-      "site": "KVCC",
+      "site": "Thomas College",
       "sport": "Boys Basketball",
       "gender": ""
     },
@@ -4776,19 +4776,6 @@
       "away_score": 15
     },
     {
-      "game_id": "74399",
-      "date": "2026-12-21",
-      "time": "6:30 PM",
-      "type": "League",
-      "status": "Normal",
-      "level": "Varsity",
-      "home": "Mt. Abram",
-      "away": "Winthrop",
-      "site": "Mt. Abram",
-      "sport": "Girls Basketball",
-      "gender": ""
-    },
-    {
       "game_id": "74403",
       "date": "2026-12-29",
       "time": "7:00 PM",
@@ -5006,19 +4993,6 @@
       "gender": "",
       "home_score": 64,
       "away_score": 36
-    },
-    {
-      "game_id": "74827",
-      "date": "2026-12-23",
-      "time": "6:30 PM",
-      "type": "League",
-      "status": "Normal",
-      "level": "Varsity",
-      "home": "Buckfield HS",
-      "away": "Greenville",
-      "site": "Buckfield",
-      "sport": "Boys Basketball",
-      "gender": ""
     },
     {
       "game_id": "74829",
@@ -5616,7 +5590,7 @@
     {
       "game_id": "74864",
       "date": "2026-12-23",
-      "time": "5:00 PM",
+      "time": "3:00 PM",
       "type": "League",
       "status": "Normal",
       "level": "Varsity",
@@ -6574,7 +6548,9 @@
       "away": "Lawrence",
       "site": "Hampden Academy",
       "sport": "Girls Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 64,
+      "away_score": 24
     },
     {
       "game_id": "77117",
@@ -6660,8 +6636,8 @@
     },
     {
       "game_id": "77658",
-      "date": "2026-12-16",
-      "time": "6:30 PM",
+      "date": "2026-12-31",
+      "time": "1:30 PM",
       "type": "League",
       "status": "Normal",
       "level": "Varsity",
@@ -7672,7 +7648,9 @@
       "away": "Caribou",
       "site": "Houlton",
       "sport": "Boys Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 18,
+      "away_score": 81
     },
     {
       "game_id": "78025",
@@ -7739,7 +7717,9 @@
       "away": "Caribou",
       "site": "Houlton HS",
       "sport": "Girls Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 55,
+      "away_score": 75
     },
     {
       "game_id": "78045",
@@ -9000,7 +8980,9 @@
       "away": "Fryeburg Academy",
       "site": "York High School",
       "sport": "Boys Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 71,
+      "away_score": 50
     },
     {
       "game_id": "63976",
@@ -14155,7 +14137,7 @@
       "site": "Lake Region High School",
       "sport": "Girls Basketball",
       "gender": "",
-      "home_score": 37,
+      "home_score": 32,
       "away_score": 55
     },
     {
@@ -15525,7 +15507,9 @@
       "away": "Deering",
       "site": "Marshwood High School Gym",
       "sport": "Girls Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 46,
+      "away_score": 34
     },
     {
       "game_id": "80311",
@@ -15584,47 +15568,30 @@
       "away_score": 39
     },
     {
-      "game_id": "79382",
-      "date": "2026-12-11",
-      "time": "6:30 PM",
+      "game_id": "80476",
+      "date": "2026-12-23",
+      "time": "4:30 PM",
       "type": "League",
       "status": "Normal",
       "level": "Varsity",
-      "home": "Oak Hill",
-      "away": "Dirigo",
-      "site": "Oak Hill",
-      "sport": "Girls Basketball",
-      "gender": "",
-      "home_score": 43,
-      "away_score": 35
+      "home": "Buckfield HS",
+      "away": "Greenville",
+      "site": "Buckfield",
+      "sport": "Boys Basketball",
+      "gender": ""
     },
     {
-      "game_id": "79543",
+      "game_id": "80480",
       "date": "2026-12-22",
       "time": "6:30 PM",
       "type": "League",
       "status": "Normal",
       "level": "Varsity",
-      "home": "Mount View",
-      "away": "Nokomis",
-      "site": "Mount View High School",
-      "sport": "Boys Basketball",
+      "home": "Dirigo",
+      "away": "Madison High School",
+      "site": "Dirigo High School",
+      "sport": "Girls Basketball",
       "gender": ""
-    },
-    {
-      "game_id": "79559",
-      "date": "2026-12-05",
-      "time": "4:00 PM",
-      "type": "League",
-      "status": "Normal",
-      "level": "Varsity",
-      "home": "John Bapst Memorial",
-      "away": "Fort Kent Community",
-      "site": "Cross Insurance Center",
-      "sport": "Boys Basketball",
-      "gender": "",
-      "home_score": 52,
-      "away_score": 56
     },
     {
       "game_id": "78599",
@@ -15750,6 +15717,49 @@
       "site": "Westbrook High School",
       "sport": "Girls Basketball",
       "gender": ""
+    },
+    {
+      "game_id": "79382",
+      "date": "2026-12-11",
+      "time": "6:30 PM",
+      "type": "League",
+      "status": "Normal",
+      "level": "Varsity",
+      "home": "Oak Hill",
+      "away": "Dirigo",
+      "site": "Oak Hill",
+      "sport": "Girls Basketball",
+      "gender": "",
+      "home_score": 43,
+      "away_score": 35
+    },
+    {
+      "game_id": "79543",
+      "date": "2026-12-22",
+      "time": "6:30 PM",
+      "type": "League",
+      "status": "Normal",
+      "level": "Varsity",
+      "home": "Mount View",
+      "away": "Nokomis",
+      "site": "Mount View High School",
+      "sport": "Boys Basketball",
+      "gender": ""
+    },
+    {
+      "game_id": "79559",
+      "date": "2026-12-05",
+      "time": "4:00 PM",
+      "type": "League",
+      "status": "Normal",
+      "level": "Varsity",
+      "home": "John Bapst Memorial",
+      "away": "Fort Kent Community",
+      "site": "Cross Insurance Center",
+      "sport": "Boys Basketball",
+      "gender": "",
+      "home_score": 52,
+      "away_score": 56
     },
     {
       "game_id": "78912",
@@ -16182,7 +16192,9 @@
       "away": "Scarborough",
       "site": "Troubh Ice Arena",
       "sport": "Ice Hockey",
-      "gender": "Boys"
+      "gender": "Boys",
+      "home_score": 5,
+      "away_score": 0
     },
     {
       "game_id": "67698",
@@ -16773,7 +16785,9 @@
       "away": "Gardiner Area",
       "site": "Biddeford Ice Arena",
       "sport": "Ice Hockey",
-      "gender": "Boys"
+      "gender": "Boys",
+      "home_score": 6,
+      "away_score": 5
     },
     {
       "game_id": "63082",

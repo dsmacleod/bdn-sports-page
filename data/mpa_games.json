@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T07:55:43.320033+00:00",
+  "last_updated": "2026-12-18T16:58:27.057652+00:00",
   "games": [
     {
       "game_id": "73092",
@@ -9696,7 +9696,7 @@
       "level": "Varsity",
       "type": "League",
       "status": "Normal",
-      "site": "KVCC",
+      "site": "Thomas College",
       "teams": [
         {
           "school": "Greenville",
@@ -10561,33 +10561,6 @@
       "away_score": 15
     },
     {
-      "game_id": "74399",
-      "date": "2026-12-21",
-      "time": "6:30 PM",
-      "sport": "Girls Basketball",
-      "gender": "",
-      "level": "Varsity",
-      "type": "League",
-      "status": "Normal",
-      "site": "Mt. Abram",
-      "teams": [
-        {
-          "school": "Mt. Abram",
-          "home_away": "Home",
-          "result": "",
-          "score": null
-        },
-        {
-          "school": "Winthrop",
-          "home_away": "Away",
-          "result": "",
-          "score": null
-        }
-      ],
-      "home": "Mt. Abram",
-      "away": "Winthrop"
-    },
-    {
       "game_id": "74403",
       "date": "2026-12-29",
       "time": "7:00 PM",
@@ -11015,33 +10988,6 @@
       "away": "Greenville",
       "home_score": 64,
       "away_score": 36
-    },
-    {
-      "game_id": "74827",
-      "date": "2026-12-23",
-      "time": "6:30 PM",
-      "sport": "Boys Basketball",
-      "gender": "",
-      "level": "Varsity",
-      "type": "League",
-      "status": "Normal",
-      "site": "Buckfield",
-      "teams": [
-        {
-          "school": "Buckfield HS",
-          "home_away": "Home",
-          "result": "",
-          "score": null
-        },
-        {
-          "school": "Greenville",
-          "home_away": "Away",
-          "result": "",
-          "score": null
-        }
-      ],
-      "home": "Buckfield HS",
-      "away": "Greenville"
     },
     {
       "game_id": "74829",
@@ -12213,7 +12159,7 @@
     {
       "game_id": "74864",
       "date": "2026-12-23",
-      "time": "5:00 PM",
+      "time": "3:00 PM",
       "sport": "Girls Basketball",
       "gender": "",
       "level": "Varsity",
@@ -14126,18 +14072,20 @@
         {
           "school": "Hampden Academy",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 64
         },
         {
           "school": "Lawrence",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 24
         }
       ],
       "home": "Hampden Academy",
-      "away": "Lawrence"
+      "away": "Lawrence",
+      "home_score": 64,
+      "away_score": 24
     },
     {
       "game_id": "77117",
@@ -14307,8 +14255,8 @@
     },
     {
       "game_id": "77658",
-      "date": "2026-12-16",
-      "time": "6:30 PM",
+      "date": "2026-12-31",
+      "time": "1:30 PM",
       "sport": "Boys Basketball",
       "gender": "",
       "level": "Varsity",
@@ -16316,18 +16264,20 @@
         {
           "school": "Houlton HS",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 18
         },
         {
           "school": "Caribou",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 81
         }
       ],
       "home": "Houlton HS",
-      "away": "Caribou"
+      "away": "Caribou",
+      "home_score": 18,
+      "away_score": 81
     },
     {
       "game_id": "78025",
@@ -16453,18 +16403,20 @@
         {
           "school": "Houlton HS",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 55
         },
         {
           "school": "Caribou",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 75
         }
       ],
       "home": "Houlton HS",
-      "away": "Caribou"
+      "away": "Caribou",
+      "home_score": 55,
+      "away_score": 75
     },
     {
       "game_id": "78045",
@@ -18928,18 +18880,20 @@
         {
           "school": "York",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 71
         },
         {
           "school": "Fryeburg Academy",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 50
         }
       ],
       "home": "York",
-      "away": "Fryeburg Academy"
+      "away": "Fryeburg Academy",
+      "home_score": 71,
+      "away_score": 50
     },
     {
       "game_id": "63976",
@@ -29143,7 +29097,7 @@
           "school": "Lake Region",
           "home_away": "Home",
           "result": "Loss",
-          "score": 37
+          "score": 32
         },
         {
           "school": "Gray-New Gloucester",
@@ -29154,7 +29108,7 @@
       ],
       "home": "Lake Region",
       "away": "Gray-New Gloucester",
-      "home_score": 37,
+      "home_score": 32,
       "away_score": 55
     },
     {
@@ -31843,18 +31797,20 @@
         {
           "school": "Marshwood",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 46
         },
         {
           "school": "Deering",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 34
         }
       ],
       "home": "Marshwood",
-      "away": "Deering"
+      "away": "Deering",
+      "home_score": 46,
+      "away_score": 34
     },
     {
       "game_id": "80311",
@@ -31969,89 +31925,58 @@
       "away_score": 39
     },
     {
-      "game_id": "79382",
-      "date": "2026-12-11",
+      "game_id": "80476",
+      "date": "2026-12-23",
+      "time": "4:30 PM",
+      "sport": "Boys Basketball",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "Buckfield",
+      "teams": [
+        {
+          "school": "Buckfield HS",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Greenville",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Buckfield HS",
+      "away": "Greenville"
+    },
+    {
+      "game_id": "80480",
+      "date": "2026-12-22",
       "time": "6:30 PM",
       "sport": "Girls Basketball",
       "gender": "",
       "level": "Varsity",
       "type": "League",
       "status": "Normal",
-      "site": "Oak Hill",
+      "site": "Dirigo High School",
       "teams": [
-        {
-          "school": "Oak Hill",
-          "home_away": "Home",
-          "result": "Win",
-          "score": 43
-        },
         {
           "school": "Dirigo",
-          "home_away": "Away",
-          "result": "Loss",
-          "score": 35
-        }
-      ],
-      "home": "Oak Hill",
-      "away": "Dirigo",
-      "home_score": 43,
-      "away_score": 35
-    },
-    {
-      "game_id": "79543",
-      "date": "2026-12-22",
-      "time": "6:30 PM",
-      "sport": "Boys Basketball",
-      "gender": "",
-      "level": "Varsity",
-      "type": "League",
-      "status": "Normal",
-      "site": "Mount View High School",
-      "teams": [
-        {
-          "school": "Mount View",
           "home_away": "Home",
           "result": "",
           "score": null
         },
         {
-          "school": "Nokomis",
+          "school": "Madison High School",
           "home_away": "Away",
           "result": "",
           "score": null
         }
       ],
-      "home": "Mount View",
-      "away": "Nokomis"
-    },
-    {
-      "game_id": "79559",
-      "date": "2026-12-05",
-      "time": "4:00 PM",
-      "sport": "Boys Basketball",
-      "gender": "",
-      "level": "Varsity",
-      "type": "League",
-      "status": "Normal",
-      "site": "Cross Insurance Center",
-      "teams": [
-        {
-          "school": "John Bapst Memorial",
-          "home_away": "Home",
-          "result": "Loss",
-          "score": 52
-        },
-        {
-          "school": "Fort Kent Community",
-          "home_away": "Away",
-          "result": "Win",
-          "score": 56
-        }
-      ],
-      "home": "John Bapst Memorial",
-      "away": "Fort Kent Community",
-      "home_score": 52,
-      "away_score": 56
+      "home": "Dirigo",
+      "away": "Madison High School"
     },
     {
       "game_id": "78599",
@@ -32303,6 +32228,91 @@
       ],
       "home": "Westbrook",
       "away": "Gorham"
+    },
+    {
+      "game_id": "79382",
+      "date": "2026-12-11",
+      "time": "6:30 PM",
+      "sport": "Girls Basketball",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "Oak Hill",
+      "teams": [
+        {
+          "school": "Oak Hill",
+          "home_away": "Home",
+          "result": "Win",
+          "score": 43
+        },
+        {
+          "school": "Dirigo",
+          "home_away": "Away",
+          "result": "Loss",
+          "score": 35
+        }
+      ],
+      "home": "Oak Hill",
+      "away": "Dirigo",
+      "home_score": 43,
+      "away_score": 35
+    },
+    {
+      "game_id": "79543",
+      "date": "2026-12-22",
+      "time": "6:30 PM",
+      "sport": "Boys Basketball",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "Mount View High School",
+      "teams": [
+        {
+          "school": "Mount View",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Nokomis",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Mount View",
+      "away": "Nokomis"
+    },
+    {
+      "game_id": "79559",
+      "date": "2026-12-05",
+      "time": "4:00 PM",
+      "sport": "Boys Basketball",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "Cross Insurance Center",
+      "teams": [
+        {
+          "school": "John Bapst Memorial",
+          "home_away": "Home",
+          "result": "Loss",
+          "score": 52
+        },
+        {
+          "school": "Fort Kent Community",
+          "home_away": "Away",
+          "result": "Win",
+          "score": 56
+        }
+      ],
+      "home": "John Bapst Memorial",
+      "away": "Fort Kent Community",
+      "home_score": 52,
+      "away_score": 56
     },
     {
       "game_id": "78912",
@@ -33158,18 +33168,20 @@
         {
           "school": "Cheverus",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 5
         },
         {
           "school": "Scarborough",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 0
         }
       ],
       "home": "Cheverus",
-      "away": "Scarborough"
+      "away": "Scarborough",
+      "home_score": 5,
+      "away_score": 0
     },
     {
       "game_id": "67698",
@@ -34323,18 +34335,20 @@
         {
           "school": "York",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 6
         },
         {
           "school": "Gardiner Area",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 5
         }
       ],
       "home": "York",
-      "away": "Gardiner Area"
+      "away": "Gardiner Area",
+      "home_score": 6,
+      "away_score": 5
     },
     {
       "game_id": "63082",
