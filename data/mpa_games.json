@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T07:39:04.276549+00:00",
+  "last_updated": "2026-12-19T16:06:48.089151+00:00",
   "games": [
     {
       "game_id": "73714",
@@ -9644,18 +9644,20 @@
         {
           "school": "Noble",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 30
         },
         {
           "school": "Bonny Eagle",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 81
         }
       ],
       "home": "Noble",
-      "away": "Bonny Eagle"
+      "away": "Bonny Eagle",
+      "home_score": 30,
+      "away_score": 81
     },
     {
       "game_id": "71655",
@@ -10013,18 +10015,20 @@
         {
           "school": "Oak Hill",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 63
         },
         {
           "school": "Lisbon",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 14
         }
       ],
       "home": "Oak Hill",
-      "away": "Lisbon"
+      "away": "Lisbon",
+      "home_score": 63,
+      "away_score": 14
     },
     {
       "game_id": "71721",
@@ -11155,18 +11159,20 @@
         {
           "school": "Vinalhaven",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 34
         },
         {
           "school": "Forest Hills Consolidated",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 33
         }
       ],
       "home": "Vinalhaven",
-      "away": "Forest Hills Consolidated"
+      "away": "Forest Hills Consolidated",
+      "home_score": 34,
+      "away_score": 33
     },
     {
       "game_id": "73062",
@@ -12105,18 +12111,20 @@
         {
           "school": "Mount View",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 39
         },
         {
           "school": "Maine Central Institute",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 54
         }
       ],
       "home": "Mount View",
-      "away": "Maine Central Institute"
+      "away": "Maine Central Institute",
+      "home_score": 39,
+      "away_score": 54
     },
     {
       "game_id": "72489",
@@ -12248,18 +12256,20 @@
         {
           "school": "Mount View",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 42
         },
         {
           "school": "Maine Central Institute",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 18
         }
       ],
       "home": "Mount View",
-      "away": "Maine Central Institute"
+      "away": "Maine Central Institute",
+      "home_score": 42,
+      "away_score": 18
     },
     {
       "game_id": "72525",
@@ -18228,7 +18238,7 @@
     {
       "game_id": "78045",
       "date": "2026-12-19",
-      "time": "2:30 PM",
+      "time": "1:00 PM",
       "sport": "Girls Basketball",
       "gender": "",
       "level": "Varsity",
@@ -18238,11 +18248,19 @@
       "teams": [
         {
           "school": "Houlton HS",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Foxcroft Academy",
           "home_away": "Away",
           "result": "",
           "score": null
         }
-      ]
+      ],
+      "home": "Houlton HS",
+      "away": "Foxcroft Academy"
     },
     {
       "game_id": "78053",
@@ -22129,18 +22147,20 @@
         {
           "school": "Central",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 56
         },
         {
           "school": "Penquis Valley HS",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 25
         }
       ],
       "home": "Central",
-      "away": "Penquis Valley HS"
+      "away": "Penquis Valley HS",
+      "home_score": 56,
+      "away_score": 25
     },
     {
       "game_id": "67882",
@@ -33037,18 +33057,20 @@
         {
           "school": "Oxford Hills",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 45
         },
         {
           "school": "Bangor",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 58
         }
       ],
       "home": "Oxford Hills",
-      "away": "Bangor"
+      "away": "Bangor",
+      "home_score": 45,
+      "away_score": 58
     },
     {
       "game_id": "67519",

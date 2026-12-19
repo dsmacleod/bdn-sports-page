@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T07:39:04.276549+00:00",
+  "last_updated": "2026-12-19T16:06:48.089151+00:00",
   "season": "winter",
   "games": [
     {
@@ -4306,7 +4306,9 @@
       "away": "Bonny Eagle",
       "site": "Noble High School",
       "sport": "Boys Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 30,
+      "away_score": 81
     },
     {
       "game_id": "71655",
@@ -4493,7 +4495,9 @@
       "away": "Lisbon",
       "site": "Oak Hill High School",
       "sport": "Girls Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 63,
+      "away_score": 14
     },
     {
       "game_id": "71721",
@@ -5075,7 +5079,9 @@
       "away": "Forest Hills Consolidated",
       "site": "Thomas College",
       "sport": "Girls Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 34,
+      "away_score": 33
     },
     {
       "game_id": "73062",
@@ -5549,7 +5555,9 @@
       "away": "Maine Central Institute",
       "site": "Mount View High School",
       "sport": "Boys Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 39,
+      "away_score": 54
     },
     {
       "game_id": "72489",
@@ -5622,7 +5630,9 @@
       "away": "Maine Central Institute",
       "site": "Mount View High School",
       "sport": "Girls Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 42,
+      "away_score": 18
     },
     {
       "game_id": "72525",
@@ -8623,12 +8633,12 @@
     {
       "game_id": "78045",
       "date": "2026-12-19",
-      "time": "2:30 PM",
+      "time": "1:00 PM",
       "type": "League",
       "status": "Normal",
       "level": "Varsity",
-      "home": "",
-      "away": "Houlton HS",
+      "home": "Houlton HS",
+      "away": "Foxcroft Academy",
       "site": "Houlton",
       "sport": "Girls Basketball",
       "gender": ""
@@ -10613,7 +10623,9 @@
       "away": "Penquis Valley HS",
       "site": "Central High School",
       "sport": "Boys Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 56,
+      "away_score": 25
     },
     {
       "game_id": "67882",
@@ -16125,7 +16137,9 @@
       "away": "Bangor",
       "site": "Oxford Hills Comprehensive High School",
       "sport": "Boys Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 45,
+      "away_score": 58
     },
     {
       "game_id": "67519",
