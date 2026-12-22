@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T08:39:57.648687+00:00",
+  "last_updated": "2026-12-22T18:23:42.755196+00:00",
   "season": "winter",
   "games": [
     {
@@ -353,7 +353,9 @@
       "away": "Westbrook",
       "site": "Richards Community Pool",
       "sport": "Swimming",
-      "gender": "Boys"
+      "gender": "Boys",
+      "home_score": 128,
+      "away_score": 11
     },
     {
       "game_id": "76197",
@@ -366,7 +368,9 @@
       "away": "Westbrook",
       "site": "Richards Community Pool",
       "sport": "Swimming",
-      "gender": "Girls"
+      "gender": "Girls",
+      "home_score": 109,
+      "away_score": 40
     },
     {
       "game_id": "74099",
@@ -3900,7 +3904,9 @@
       "away": "Nokomis",
       "site": "OTHS- Mackenzie Gym",
       "sport": "Boys Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 30,
+      "away_score": 43
     },
     {
       "game_id": "77839",
@@ -4838,7 +4844,9 @@
       "away": "Hermon",
       "site": "Old Town High School",
       "sport": "Girls Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 25,
+      "away_score": 60
     },
     {
       "game_id": "76274",
@@ -5004,7 +5012,9 @@
       "away": "Thornton Academy",
       "site": "Marshwood High School Gym",
       "sport": "Girls Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 23,
+      "away_score": 57
     },
     {
       "game_id": "76383",
@@ -7019,7 +7029,9 @@
       "away": "Mountain Valley",
       "site": "Lisbon High School",
       "sport": "Girls Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 9,
+      "away_score": 33
     },
     {
       "game_id": "71877",
@@ -8871,6 +8883,75 @@
       "away_score": 32
     },
     {
+      "game_id": "72876",
+      "date": "2026-12-29",
+      "time": "6:30 PM",
+      "type": "League",
+      "status": "Normal",
+      "level": "Varsity",
+      "home": "Monmouth Academy",
+      "away": "Mountain Valley",
+      "site": "Monmouth Academy",
+      "sport": "Girls Basketball",
+      "gender": ""
+    },
+    {
+      "game_id": "72878",
+      "date": "2027-01-02",
+      "time": "4:00 PM",
+      "type": "League",
+      "status": "Normal",
+      "level": "Varsity",
+      "home": "Monmouth Academy",
+      "away": "Carrabec",
+      "site": "Monmouth Academy",
+      "sport": "Girls Basketball",
+      "gender": ""
+    },
+    {
+      "game_id": "72899",
+      "date": "2026-12-03",
+      "time": "6:30 PM",
+      "type": "League",
+      "status": "Normal",
+      "level": "Varsity",
+      "home": "Monmouth Academy",
+      "away": "Madison High School",
+      "site": "Monmouth Academy",
+      "sport": "Boys Basketball",
+      "gender": "",
+      "home_score": 52,
+      "away_score": 48
+    },
+    {
+      "game_id": "72901",
+      "date": "2026-12-11",
+      "time": "6:30 PM",
+      "type": "League",
+      "status": "Normal",
+      "level": "Varsity",
+      "home": "Mt. Abram",
+      "away": "Monmouth Academy",
+      "site": "Mt. Abram",
+      "sport": "Boys Basketball",
+      "gender": "",
+      "home_score": 40,
+      "away_score": 56
+    },
+    {
+      "game_id": "72903",
+      "date": "2026-12-29",
+      "time": "12:30 PM",
+      "type": "League",
+      "status": "Normal",
+      "level": "Varsity",
+      "home": "Monmouth Academy",
+      "away": "Telstar Regional",
+      "site": "Monmouth Academy",
+      "sport": "Boys Basketball",
+      "gender": ""
+    },
+    {
       "game_id": "72905",
       "date": "2027-01-02",
       "time": "5:30 PM",
@@ -10094,7 +10175,9 @@
       "away": "Oxford Hills",
       "site": "@ Bangor High School",
       "sport": "Girls Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 64,
+      "away_score": 34
     },
     {
       "game_id": "67436",
@@ -10625,7 +10708,9 @@
       "away": "Bonny Eagle",
       "site": "Biddeford High School - Tiger Gym",
       "sport": "Boys Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 30,
+      "away_score": 45
     },
     {
       "game_id": "69266",
@@ -11247,7 +11332,9 @@
       "away": "Deer Isle-Stonington",
       "site": "Jonesport-Beals High School",
       "sport": "Boys Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 69,
+      "away_score": 45
     },
     {
       "game_id": "68975",
@@ -11348,7 +11435,9 @@
       "away": "Deer Isle-Stonington",
       "site": "Jonesport-Beals High School",
       "sport": "Girls Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 29,
+      "away_score": 51
     },
     {
       "game_id": "69016",
@@ -13660,7 +13749,7 @@
     {
       "game_id": "62998",
       "date": "2027-01-05",
-      "time": "5:30 PM",
+      "time": "6:00 PM",
       "type": "League",
       "status": "Normal",
       "level": "Varsity",
@@ -18127,7 +18216,9 @@
       "away": "Presque Isle",
       "site": "TBA",
       "sport": "Girls Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 52,
+      "away_score": 36
     },
     {
       "game_id": "80410",
@@ -18559,7 +18650,9 @@
       "away": "Houlton HS",
       "site": "Thomas College Ice Vault",
       "sport": "Ice Hockey",
-      "gender": "Boys"
+      "gender": "Boys",
+      "home_score": 3,
+      "away_score": 1
     },
     {
       "game_id": "63350",
@@ -18688,7 +18781,9 @@
       "away": "Falmouth",
       "site": "Dover Ice Arena",
       "sport": "Ice Hockey",
-      "gender": "Girls"
+      "gender": "Girls",
+      "home_score": 0,
+      "away_score": 5
     },
     {
       "game_id": "63091",
@@ -21332,62 +21427,6 @@
       "gender": "Coed"
     },
     {
-      "game_id": "72876",
-      "date": "2026-12-29",
-      "time": "6:30 PM",
-      "type": "League",
-      "status": "Normal",
-      "level": "Varsity",
-      "home": "Monmouth Academy",
-      "away": "Mountain Valley",
-      "site": "Monmouth Academy",
-      "sport": "Girls Basketball",
-      "gender": ""
-    },
-    {
-      "game_id": "72878",
-      "date": "2027-01-02",
-      "time": "4:00 PM",
-      "type": "League",
-      "status": "Normal",
-      "level": "Varsity",
-      "home": "Monmouth Academy",
-      "away": "Carrabec",
-      "site": "Monmouth Academy",
-      "sport": "Girls Basketball",
-      "gender": ""
-    },
-    {
-      "game_id": "72899",
-      "date": "2026-12-03",
-      "time": "6:30 PM",
-      "type": "League",
-      "status": "Normal",
-      "level": "Varsity",
-      "home": "Monmouth Academy",
-      "away": "Madison High School",
-      "site": "Monmouth Academy",
-      "sport": "Boys Basketball",
-      "gender": "",
-      "home_score": 52,
-      "away_score": 48
-    },
-    {
-      "game_id": "72901",
-      "date": "2026-12-11",
-      "time": "6:30 PM",
-      "type": "League",
-      "status": "Normal",
-      "level": "Varsity",
-      "home": "Mt. Abram",
-      "away": "Monmouth Academy",
-      "site": "Mt. Abram",
-      "sport": "Boys Basketball",
-      "gender": "",
-      "home_score": 40,
-      "away_score": 56
-    },
-    {
       "game_id": "78776",
       "date": "2027-01-02",
       "time": "11:00 AM",
@@ -21464,19 +21503,6 @@
       "site": "@ Sugarloaf Outdoor Center",
       "sport": "Nordic Ski",
       "gender": "Coed"
-    },
-    {
-      "game_id": "72903",
-      "date": "2026-12-18",
-      "time": "Postponed",
-      "type": "League",
-      "status": "Postponed",
-      "level": "Varsity",
-      "home": "Monmouth Academy",
-      "away": "Telstar Regional",
-      "site": "Monmouth Academy",
-      "sport": "Boys Basketball",
-      "gender": ""
     },
     {
       "game_id": "68500",
