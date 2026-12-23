@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T08:34:22.833005+00:00",
+  "last_updated": "2026-12-23T18:18:03.666265+00:00",
   "games": [
     {
       "game_id": "73698",
@@ -6822,18 +6822,20 @@
         {
           "school": "Rangeley Lakes Regional",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 35
         },
         {
           "school": "Buckfield HS",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 44
         }
       ],
       "home": "Rangeley Lakes Regional",
-      "away": "Buckfield HS"
+      "away": "Buckfield HS",
+      "home_score": 35,
+      "away_score": 44
     },
     {
       "game_id": "74900",
@@ -16663,18 +16665,20 @@
         {
           "school": "Noble",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 36
         },
         {
           "school": "Scarborough",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 73
         }
       ],
       "home": "Noble",
-      "away": "Scarborough"
+      "away": "Scarborough",
+      "home_score": 36,
+      "away_score": 73
     },
     {
       "game_id": "71657",
@@ -16862,18 +16866,20 @@
         {
           "school": "Lisbon",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 43
         },
         {
           "school": "Oak Hill",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 61
         }
       ],
       "home": "Lisbon",
-      "away": "Oak Hill"
+      "away": "Oak Hill",
+      "home_score": 43,
+      "away_score": 61
     },
     {
       "game_id": "71684",
@@ -23207,18 +23213,20 @@
         {
           "school": "Buckfield HS",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 84
         },
         {
           "school": "Rangeley Lakes Regional",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 59
         }
       ],
       "home": "Rangeley Lakes Regional",
-      "away": "Buckfield HS"
+      "away": "Buckfield HS",
+      "home_score": 59,
+      "away_score": 84
     },
     {
       "game_id": "69260",
@@ -23663,18 +23671,20 @@
         {
           "school": "Bangor",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 71
         },
         {
           "school": "Brewer",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 52
         }
       ],
       "home": "Bangor",
-      "away": "Brewer"
+      "away": "Brewer",
+      "home_score": 71,
+      "away_score": 52
     },
     {
       "game_id": "67521",
@@ -30928,18 +30938,20 @@
         {
           "school": "York",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 66
         },
         {
           "school": "Wells",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 48
         }
       ],
       "home": "York",
-      "away": "Wells"
+      "away": "Wells",
+      "home_score": 66,
+      "away_score": 48
     },
     {
       "game_id": "63978",
@@ -38106,18 +38118,20 @@
         {
           "school": "John Bapst Memorial",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 44
         },
         {
           "school": "Presque Isle",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 58
         }
       ],
       "home": "John Bapst Memorial",
-      "away": "Presque Isle"
+      "away": "Presque Isle",
+      "home_score": 44,
+      "away_score": 58
     },
     {
       "game_id": "80315",
