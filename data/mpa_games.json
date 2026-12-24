@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T08:33:46.937291+00:00",
+  "last_updated": "2026-12-24T17:58:19.251661+00:00",
   "games": [
     {
       "game_id": "72876",
@@ -40294,18 +40294,20 @@
         {
           "school": "Windham",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 1
         },
         {
           "school": "Marshwood",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 7
         }
       ],
       "home": "Windham",
-      "away": "Marshwood"
+      "away": "Marshwood",
+      "home_score": 1,
+      "away_score": 7
     },
     {
       "game_id": "77890",
@@ -44264,18 +44266,20 @@
         {
           "school": "Greely",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 0
         },
         {
           "school": "Gorham",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 5
         }
       ],
       "home": "Greely",
-      "away": "Gorham"
+      "away": "Gorham",
+      "home_score": 0,
+      "away_score": 5
     },
     {
       "game_id": "75792",

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T08:33:46.937291+00:00",
+  "last_updated": "2026-12-24T17:58:19.251661+00:00",
   "season": "winter",
   "games": [
     {
@@ -19776,7 +19776,9 @@
       "away": "Marshwood",
       "site": "USM",
       "sport": "Ice Hockey",
-      "gender": "Boys"
+      "gender": "Boys",
+      "home_score": 1,
+      "away_score": 7
     },
     {
       "game_id": "77890",
@@ -21782,7 +21784,9 @@
       "away": "Gorham",
       "site": "Falmouth Family Ice",
       "sport": "Ice Hockey",
-      "gender": "Girls"
+      "gender": "Girls",
+      "home_score": 0,
+      "away_score": 5
     },
     {
       "game_id": "75792",
