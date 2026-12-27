@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T17:00:45.508083+00:00",
+  "last_updated": "2026-12-27T08:31:39.501659+00:00",
   "season": "winter",
   "games": [
     {
@@ -11902,7 +11902,7 @@
     {
       "game_id": "67593",
       "date": "2026-12-29",
-      "time": "6:30 PM",
+      "time": "6:00 PM",
       "type": "League",
       "status": "Normal",
       "level": "Varsity",
@@ -22750,7 +22750,9 @@
       "away": "Brewer",
       "site": "Norway Savings Bank Arena",
       "sport": "Ice Hockey",
-      "gender": "Girls"
+      "gender": "Girls",
+      "home_score": 10,
+      "away_score": 1
     },
     {
       "game_id": "62682",
@@ -24986,8 +24988,34 @@
       "gender": "Boys"
     },
     {
+      "game_id": "78843",
+      "date": "2027-01-10",
+      "time": "5:30 PM",
+      "type": "League",
+      "status": "Normal",
+      "level": "Varsity",
+      "home": "Gorham",
+      "away": "",
+      "site": "Pleasant Mountain",
+      "sport": "Alpine Ski",
+      "gender": "Boys"
+    },
+    {
       "game_id": "78895",
       "date": "2027-01-08",
+      "time": "5:30 PM",
+      "type": "League",
+      "status": "Normal",
+      "level": "Varsity",
+      "home": "Gorham",
+      "away": "",
+      "site": "Pleasant Mountain",
+      "sport": "Alpine Ski",
+      "gender": "Girls"
+    },
+    {
+      "game_id": "78974",
+      "date": "2027-01-10",
       "time": "5:30 PM",
       "type": "League",
       "status": "Normal",

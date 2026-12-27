@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T17:00:45.508083+00:00",
+  "last_updated": "2026-12-27T08:31:39.501659+00:00",
   "games": [
     {
       "game_id": "75159",
@@ -24973,7 +24973,7 @@
     {
       "game_id": "67593",
       "date": "2026-12-29",
-      "time": "6:30 PM",
+      "time": "6:00 PM",
       "sport": "Girls Basketball",
       "gender": "",
       "level": "Varsity",
@@ -46468,18 +46468,20 @@
         {
           "school": "Edward Little",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 10
         },
         {
           "school": "Brewer",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 1
         }
       ],
       "home": "Edward Little",
-      "away": "Brewer"
+      "away": "Brewer",
+      "home_score": 10,
+      "away_score": 1
     },
     {
       "game_id": "62682",
@@ -52331,8 +52333,46 @@
       ]
     },
     {
+      "game_id": "78843",
+      "date": "2027-01-10",
+      "time": "5:30 PM",
+      "sport": "Alpine Ski",
+      "gender": "Boys",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "Pleasant Mountain",
+      "teams": [
+        {
+          "school": "Gorham",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        }
+      ]
+    },
+    {
       "game_id": "78895",
       "date": "2027-01-08",
+      "time": "5:30 PM",
+      "sport": "Alpine Ski",
+      "gender": "Girls",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "Pleasant Mountain",
+      "teams": [
+        {
+          "school": "Gorham",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        }
+      ]
+    },
+    {
+      "game_id": "78974",
+      "date": "2027-01-10",
       "time": "5:30 PM",
       "sport": "Alpine Ski",
       "gender": "Girls",
