@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T09:18:52.280099+00:00",
+  "last_updated": "2026-12-29T19:16:40.533352+00:00",
   "season": "winter",
   "games": [
     {
@@ -95,7 +95,9 @@
       "away": "Telstar Regional",
       "site": "Monmouth Academy",
       "sport": "Boys Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 98,
+      "away_score": 20
     },
     {
       "game_id": "72905",
@@ -8364,7 +8366,9 @@
       "away": "Hampden Academy",
       "site": "Brunswick High School",
       "sport": "Boys Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 57,
+      "away_score": 36
     },
     {
       "game_id": "62889",
@@ -10828,7 +10832,9 @@
       "away": "Falmouth",
       "site": "Miles Field House",
       "sport": "Girls Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 59,
+      "away_score": 27
     },
     {
       "game_id": "69148",
@@ -15686,7 +15692,9 @@
       "away": "Gorham",
       "site": "DHS Gym",
       "sport": "Boys Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 43,
+      "away_score": 48
     },
     {
       "game_id": "77101",
@@ -18157,7 +18165,9 @@
       "away": "Madison High School",
       "site": "Dirigo High School",
       "sport": "Girls Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 48,
+      "away_score": 47
     },
     {
       "game_id": "80599",
@@ -18169,6 +18179,19 @@
       "home": "Belfast Area",
       "away": "Oceanside",
       "site": "Belfast High School",
+      "sport": "Boys Basketball",
+      "gender": ""
+    },
+    {
+      "game_id": "80722",
+      "date": "2026-12-29",
+      "time": "6:30 PM",
+      "type": "League",
+      "status": "Normal",
+      "level": "Varsity",
+      "home": "Dirigo",
+      "away": "Lisbon",
+      "site": "Dirigo High School",
       "sport": "Boys Basketball",
       "gender": ""
     },
@@ -18254,7 +18277,9 @@
       "away": "Messalonskee",
       "site": "Sawyer Arena",
       "sport": "Ice Hockey",
-      "gender": "Boys"
+      "gender": "Boys",
+      "home_score": 0,
+      "away_score": 0
     },
     {
       "game_id": "78644",
@@ -18951,7 +18976,9 @@
       "away": "Messalonskee",
       "site": "Sawyer Arena",
       "sport": "Ice Hockey",
-      "gender": "Boys"
+      "gender": "Boys",
+      "home_score": 0,
+      "away_score": 3
     },
     {
       "game_id": "67610",
@@ -18992,7 +19019,9 @@
       "away": "Hampden Academy",
       "site": "Alfond Arena",
       "sport": "Ice Hockey",
-      "gender": "Boys"
+      "gender": "Boys",
+      "home_score": 0,
+      "away_score": 12
     },
     {
       "game_id": "67614",
@@ -19772,7 +19801,9 @@
       "away": "Houlton HS",
       "site": "TIA",
       "sport": "Ice Hockey",
-      "gender": "Boys"
+      "gender": "Boys",
+      "home_score": 4,
+      "away_score": 1
     },
     {
       "game_id": "62406",

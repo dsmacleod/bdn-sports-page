@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T09:18:52.280099+00:00",
+  "last_updated": "2026-12-29T19:16:40.533352+00:00",
   "games": [
     {
       "game_id": "72876",
@@ -181,18 +181,20 @@
         {
           "school": "Monmouth Academy",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 98
         },
         {
           "school": "Telstar Regional",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 20
         }
       ],
       "home": "Monmouth Academy",
-      "away": "Telstar Regional"
+      "away": "Telstar Regional",
+      "home_score": 98,
+      "away_score": 20
     },
     {
       "game_id": "72905",
@@ -16588,18 +16590,20 @@
         {
           "school": "Brunswick",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 57
         },
         {
           "school": "Hampden Academy",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 36
         }
       ],
       "home": "Brunswick",
-      "away": "Hampden Academy"
+      "away": "Hampden Academy",
+      "home_score": 57,
+      "away_score": 36
     },
     {
       "game_id": "62889",
@@ -21488,18 +21492,20 @@
         {
           "school": "Thornton Academy",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 59
         },
         {
           "school": "Falmouth",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 27
         }
       ],
       "home": "Thornton Academy",
-      "away": "Falmouth"
+      "away": "Falmouth",
+      "home_score": 59,
+      "away_score": 27
     },
     {
       "game_id": "69148",
@@ -31134,18 +31140,20 @@
         {
           "school": "Deering",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 43
         },
         {
           "school": "Gorham",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 48
         }
       ],
       "home": "Deering",
-      "away": "Gorham"
+      "away": "Gorham",
+      "home_score": 43,
+      "away_score": 48
     },
     {
       "game_id": "77101",
@@ -36047,18 +36055,20 @@
         {
           "school": "Dirigo",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 48
         },
         {
           "school": "Madison High School",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 47
         }
       ],
       "home": "Dirigo",
-      "away": "Madison High School"
+      "away": "Madison High School",
+      "home_score": 48,
+      "away_score": 47
     },
     {
       "game_id": "80599",
@@ -36086,6 +36096,33 @@
       ],
       "home": "Belfast Area",
       "away": "Oceanside"
+    },
+    {
+      "game_id": "80722",
+      "date": "2026-12-29",
+      "time": "6:30 PM",
+      "sport": "Boys Basketball",
+      "gender": "",
+      "level": "Varsity",
+      "type": "League",
+      "status": "Normal",
+      "site": "Dirigo High School",
+      "teams": [
+        {
+          "school": "Dirigo",
+          "home_away": "Home",
+          "result": "",
+          "score": null
+        },
+        {
+          "school": "Lisbon",
+          "home_away": "Away",
+          "result": "",
+          "score": null
+        }
+      ],
+      "home": "Dirigo",
+      "away": "Lisbon"
     },
     {
       "game_id": "79559",
@@ -36242,18 +36279,20 @@
         {
           "school": "Hampden Academy",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Tied",
+          "score": 0
         },
         {
           "school": "Messalonskee",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Tied",
+          "score": 0
         }
       ],
       "home": "Hampden Academy",
-      "away": "Messalonskee"
+      "away": "Messalonskee",
+      "home_score": 0,
+      "away_score": 0
     },
     {
       "game_id": "78644",
@@ -37625,18 +37664,20 @@
         {
           "school": "Bangor",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 0
         },
         {
           "school": "Messalonskee",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 3
         }
       ],
       "home": "Bangor",
-      "away": "Messalonskee"
+      "away": "Messalonskee",
+      "home_score": 0,
+      "away_score": 3
     },
     {
       "game_id": "67610",
@@ -37708,18 +37749,20 @@
         {
           "school": "Bangor",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 0
         },
         {
           "school": "Hampden Academy",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 12
         }
       ],
       "home": "Bangor",
-      "away": "Hampden Academy"
+      "away": "Hampden Academy",
+      "home_score": 0,
+      "away_score": 12
     },
     {
       "game_id": "67614",
@@ -39244,18 +39287,20 @@
         {
           "school": "Cape Elizabeth",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 4
         },
         {
           "school": "Houlton HS",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 1
         }
       ],
       "home": "Cape Elizabeth",
-      "away": "Houlton HS"
+      "away": "Houlton HS",
+      "home_score": 4,
+      "away_score": 1
     },
     {
       "game_id": "62406",
