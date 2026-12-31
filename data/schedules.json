@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T09:08:03.209241+00:00",
+  "last_updated": "2026-12-31T19:08:33.308798+00:00",
   "season": "winter",
   "games": [
     {
@@ -3782,7 +3782,7 @@
     {
       "game_id": "75241",
       "date": "2027-01-02",
-      "time": "5:00 PM",
+      "time": "6:30 PM",
       "type": "League",
       "status": "Normal",
       "level": "Varsity",
@@ -3903,7 +3903,7 @@
     {
       "game_id": "75282",
       "date": "2027-01-02",
-      "time": "",
+      "time": "5:00 PM",
       "type": "League",
       "status": "Normal",
       "level": "Varsity",
@@ -6054,7 +6054,9 @@
       "away": "Dexter Regional",
       "site": "Penquis Valley High School",
       "sport": "Boys Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 37,
+      "away_score": 42
     },
     {
       "game_id": "77070",
@@ -8885,7 +8887,9 @@
       "away": "Winslow",
       "site": "Mount View High School",
       "sport": "Boys Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 45,
+      "away_score": 50
     },
     {
       "game_id": "65651",
@@ -15088,7 +15092,9 @@
       "away": "Fort Fairfield HS",
       "site": "Washburn District High School",
       "sport": "Girls Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 9,
+      "away_score": 48
     },
     {
       "game_id": "68132",
@@ -20500,7 +20506,9 @@
       "away": "Gorham",
       "site": "Rochester Ice Arena",
       "sport": "Ice Hockey",
-      "gender": "Girls"
+      "gender": "Girls",
+      "home_score": 3,
+      "away_score": 7
     },
     {
       "game_id": "63093",
@@ -21304,7 +21312,9 @@
       "away": "York",
       "site": "Rochester Ice Arena",
       "sport": "Ice Hockey",
-      "gender": "Boys"
+      "gender": "Boys",
+      "home_score": 8,
+      "away_score": 0
     },
     {
       "game_id": "78914",
@@ -21403,7 +21413,9 @@
       "away": "Cony HS",
       "site": "Alfond Arena",
       "sport": "Ice Hockey",
-      "gender": "Boys"
+      "gender": "Boys",
+      "home_score": 0,
+      "away_score": 6
     },
     {
       "game_id": "77897",
@@ -22070,7 +22082,9 @@
       "away": "Winslow",
       "site": "Family Ice",
       "sport": "Ice Hockey",
-      "gender": "Girls"
+      "gender": "Girls",
+      "home_score": 1,
+      "away_score": 0
     },
     {
       "game_id": "75763",
@@ -26776,7 +26790,9 @@
       "away": "Scarborough",
       "site": "Cheverus High School",
       "sport": "Boys Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 74,
+      "away_score": 32
     },
     {
       "game_id": "70397",
@@ -27614,7 +27630,9 @@
       "away": "Forest Hills Consolidated",
       "site": "Buckfield High School",
       "sport": "Girls Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 44,
+      "away_score": 27
     },
     {
       "game_id": "73066",
@@ -28085,7 +28103,9 @@
       "away": "Forest Hills Consolidated",
       "site": "Buckfield High School",
       "sport": "Boys Basketball",
-      "gender": ""
+      "gender": "",
+      "home_score": 77,
+      "away_score": 67
     },
     {
       "game_id": "72859",

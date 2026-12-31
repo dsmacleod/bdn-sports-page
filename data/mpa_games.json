@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T09:08:03.209241+00:00",
+  "last_updated": "2026-12-31T19:08:33.308798+00:00",
   "games": [
     {
       "game_id": "75159",
@@ -9019,7 +9019,7 @@
     {
       "game_id": "75241",
       "date": "2027-01-02",
-      "time": "5:00 PM",
+      "time": "6:30 PM",
       "sport": "Boys Basketball",
       "gender": "",
       "level": "Varsity",
@@ -9266,7 +9266,7 @@
     {
       "game_id": "75282",
       "date": "2027-01-02",
-      "time": "",
+      "time": "5:00 PM",
       "sport": "Girls Basketball",
       "gender": "",
       "level": "Varsity",
@@ -13534,18 +13534,20 @@
         {
           "school": "Penquis Valley HS",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 37
         },
         {
           "school": "Dexter Regional",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 42
         }
       ],
       "home": "Penquis Valley HS",
-      "away": "Dexter Regional"
+      "away": "Dexter Regional",
+      "home_score": 37,
+      "away_score": 42
     },
     {
       "game_id": "77070",
@@ -19143,18 +19145,20 @@
         {
           "school": "Winslow",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 50
         },
         {
           "school": "Mount View",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 45
         }
       ],
       "home": "Mount View",
-      "away": "Winslow"
+      "away": "Winslow",
+      "home_score": 45,
+      "away_score": 50
     },
     {
       "game_id": "65651",
@@ -31448,18 +31452,20 @@
         {
           "school": "Washburn District",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 9
         },
         {
           "school": "Fort Fairfield HS",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 48
         }
       ],
       "home": "Washburn District",
-      "away": "Fort Fairfield HS"
+      "away": "Fort Fairfield HS",
+      "home_score": 9,
+      "away_score": 48
     },
     {
       "game_id": "68132",
@@ -42197,18 +42203,20 @@
         {
           "school": "York",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 3
         },
         {
           "school": "Gorham",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 7
         }
       ],
       "home": "York",
-      "away": "Gorham"
+      "away": "Gorham",
+      "home_score": 3,
+      "away_score": 7
     },
     {
       "game_id": "63093",
@@ -43785,18 +43793,20 @@
         {
           "school": "Spaulding (NH)",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 8
         },
         {
           "school": "York",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 0
         }
       ],
       "home": "Spaulding (NH)",
-      "away": "York"
+      "away": "York",
+      "home_score": 8,
+      "away_score": 0
     },
     {
       "game_id": "78914",
@@ -43982,18 +43992,20 @@
         {
           "school": "Old Town",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 0
         },
         {
           "school": "Cony HS",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 6
         }
       ],
       "home": "Old Town",
-      "away": "Cony HS"
+      "away": "Cony HS",
+      "home_score": 0,
+      "away_score": 6
     },
     {
       "game_id": "77897",
@@ -45307,18 +45319,20 @@
         {
           "school": "Falmouth",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 1
         },
         {
           "school": "Winslow",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 0
         }
       ],
       "home": "Falmouth",
-      "away": "Winslow"
+      "away": "Winslow",
+      "home_score": 1,
+      "away_score": 0
     },
     {
       "game_id": "75763",
@@ -56145,18 +56159,20 @@
         {
           "school": "Cheverus",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 74
         },
         {
           "school": "Scarborough",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 32
         }
       ],
       "home": "Cheverus",
-      "away": "Scarborough"
+      "away": "Scarborough",
+      "home_score": 74,
+      "away_score": 32
     },
     {
       "game_id": "70397",
@@ -57795,18 +57811,20 @@
         {
           "school": "Buckfield HS",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 44
         },
         {
           "school": "Forest Hills Consolidated",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 27
         }
       ],
       "home": "Buckfield HS",
-      "away": "Forest Hills Consolidated"
+      "away": "Forest Hills Consolidated",
+      "home_score": 44,
+      "away_score": 27
     },
     {
       "game_id": "73066",
@@ -58728,18 +58746,20 @@
         {
           "school": "Buckfield HS",
           "home_away": "Home",
-          "result": "",
-          "score": null
+          "result": "Win",
+          "score": 77
         },
         {
           "school": "Forest Hills Consolidated",
           "home_away": "Away",
-          "result": "",
-          "score": null
+          "result": "Loss",
+          "score": 67
         }
       ],
       "home": "Buckfield HS",
-      "away": "Forest Hills Consolidated"
+      "away": "Forest Hills Consolidated",
+      "home_score": 77,
+      "away_score": 67
     },
     {
       "game_id": "72859",
